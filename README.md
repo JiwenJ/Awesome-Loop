@@ -16,16 +16,48 @@ Papers and code on **looped Transformers**, **recurrent-depth language models**,
 
 ## Browse by topic
 
-| Topic | Representative papers |
-| :--- | :--- |
-| ![Foundations and theory](https://img.shields.io/badge/Foundations%20%26%20Theory-314B74?style=flat-square) | [Reasoning with Latent Thoughts](https://arxiv.org/abs/2502.17416) · [Chain of Thought vs. Latent Thought](https://arxiv.org/abs/2509.25239) · [Looped Transformers for Length Generalization](https://arxiv.org/abs/2409.15647) |
-| ![Architecture and pretraining](https://img.shields.io/badge/Architecture%20%26%20Pretraining-254A84?style=flat-square) | [Huginn](https://arxiv.org/abs/2502.05171) · [Ouro](https://arxiv.org/abs/2510.25741) · [Recurloop](https://arxiv.org/abs/2612.03907) |
-| ![Optimization and scaling](https://img.shields.io/badge/Optimization%20%26%20Scaling-0E625E?style=flat-square) | [Iso-Depth Scaling Laws](https://arxiv.org/abs/2604.21106) · [Truncate or Not?](https://arxiv.org/abs/2610.26030) · [Sparrow](https://arxiv.org/abs/2611.31513) · [LoopAda](https://arxiv.org/abs/2611.35881) |
-| ![Checkpoint adaptation](https://img.shields.io/badge/Checkpoint%20Adaptation-7E4267?style=flat-square) | [Retrofitted Recurrence](https://arxiv.org/abs/2511.07384) · [Closing the Loop](https://arxiv.org/abs/2610.00673) · [There Is No Free Loop](https://arxiv.org/abs/2610.42030) · [Continual Pretraining and Forgetting](https://vincentlarkin.com/papers/looped-forgetting.html) |
-| ![Adaptive depth](https://img.shields.io/badge/Adaptive%20Depth-624A88?style=flat-square) | [Mixture of Recursions](https://arxiv.org/abs/2507.10524) · [LoopFormer](https://arxiv.org/abs/2602.11451) · [Spherical Fixed-Point Reasoners](https://arxiv.org/abs/2610.25646) |
-| ![Serving and memory](https://img.shields.io/badge/Serving%20%26%20Memory-225A6B?style=flat-square) | [MELT](https://arxiv.org/abs/2605.07721) · [LoopSpec](https://arxiv.org/abs/2609.17184) · [DLA](https://arxiv.org/abs/2612.02990) · [CED-Loop](https://arxiv.org/abs/2612.07005) |
-| ![Analysis and diagnostics](https://img.shields.io/badge/Analysis%20%26%20Diagnostics-785538?style=flat-square) | [Mechanistic Analysis of Looped Reasoning LMs](https://arxiv.org/abs/2604.11791) · [Shared Weights, Selected Computations](https://arxiv.org/abs/2609.39892) · [LoopTitan](https://arxiv.org/abs/2611.34821) |
-| ![Reasoners and applications](https://img.shields.io/badge/Reasoners%20%26%20Applications-694D60?style=flat-square) | [HRM](https://arxiv.org/abs/2506.21734) · [TRM](https://arxiv.org/abs/2510.04871) · [Loop2Vec](https://arxiv.org/abs/2612.07682) · [LoopDrive](https://arxiv.org/abs/2612.06316) |
+<table>
+  <thead>
+    <tr>
+      <th align="left" valign="middle">Topic</th>
+      <th align="left" valign="middle">Representative papers</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="middle"><img src="https://img.shields.io/badge/Foundations%20%26%20Theory-314B74?style=flat-square" alt="Foundations and theory" align="middle"></td>
+      <td valign="middle"><a href="https://arxiv.org/abs/2502.17416">Reasoning with Latent Thoughts</a> · <a href="https://arxiv.org/abs/2509.25239">Chain of Thought vs. Latent Thought</a> · <a href="https://arxiv.org/abs/2409.15647">Looped Transformers for Length Generalization</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><img src="https://img.shields.io/badge/Architecture%20%26%20Pretraining-254A84?style=flat-square" alt="Architecture and pretraining" align="middle"></td>
+      <td valign="middle"><a href="https://arxiv.org/abs/2502.05171">Huginn</a> · <a href="https://arxiv.org/abs/2510.25741">Ouro</a> · <a href="https://arxiv.org/abs/2612.03907">Recurloop</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><img src="https://img.shields.io/badge/Optimization%20%26%20Scaling-0E625E?style=flat-square" alt="Optimization and scaling" align="middle"></td>
+      <td valign="middle"><a href="https://arxiv.org/abs/2604.21106">Iso-Depth Scaling Laws</a> · <a href="https://arxiv.org/abs/2610.26030">Truncate or Not?</a> · <a href="https://arxiv.org/abs/2611.31513">Sparrow</a> · <a href="https://arxiv.org/abs/2611.35881">LoopAda</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><img src="https://img.shields.io/badge/Checkpoint%20Adaptation-7E4267?style=flat-square" alt="Checkpoint adaptation" align="middle"></td>
+      <td valign="middle"><a href="https://arxiv.org/abs/2511.07384">Retrofitted Recurrence</a> · <a href="https://arxiv.org/abs/2610.00673">Closing the Loop</a> · <a href="https://arxiv.org/abs/2610.42030">There Is No Free Loop</a> · <a href="https://vincentlarkin.com/papers/looped-forgetting.html">Continual Pretraining and Forgetting</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><img src="https://img.shields.io/badge/Adaptive%20Depth-624A88?style=flat-square" alt="Adaptive depth" align="middle"></td>
+      <td valign="middle"><a href="https://arxiv.org/abs/2507.10524">Mixture of Recursions</a> · <a href="https://arxiv.org/abs/2602.11451">LoopFormer</a> · <a href="https://arxiv.org/abs/2610.25646">Spherical Fixed-Point Reasoners</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><img src="https://img.shields.io/badge/Serving%20%26%20Memory-225A6B?style=flat-square" alt="Serving and memory" align="middle"></td>
+      <td valign="middle"><a href="https://arxiv.org/abs/2605.07721">MELT</a> · <a href="https://arxiv.org/abs/2609.17184">LoopSpec</a> · <a href="https://arxiv.org/abs/2612.02990">DLA</a> · <a href="https://arxiv.org/abs/2612.07005">CED-Loop</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><img src="https://img.shields.io/badge/Analysis%20%26%20Diagnostics-785538?style=flat-square" alt="Analysis and diagnostics" align="middle"></td>
+      <td valign="middle"><a href="https://arxiv.org/abs/2604.11791">Mechanistic Analysis of Looped Reasoning LMs</a> · <a href="https://arxiv.org/abs/2609.39892">Shared Weights, Selected Computations</a> · <a href="https://arxiv.org/abs/2611.34821">LoopTitan</a></td>
+    </tr>
+    <tr>
+      <td valign="middle"><img src="https://img.shields.io/badge/Reasoners%20%26%20Applications-694D60?style=flat-square" alt="Reasoners and applications" align="middle"></td>
+      <td valign="middle"><a href="https://arxiv.org/abs/2506.21734">HRM</a> · <a href="https://arxiv.org/abs/2510.04871">TRM</a> · <a href="https://arxiv.org/abs/2612.07682">Loop2Vec</a> · <a href="https://arxiv.org/abs/2612.06316">LoopDrive</a></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Contents
 
