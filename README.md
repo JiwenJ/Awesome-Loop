@@ -8,9 +8,24 @@
 [![Code Links](https://img.shields.io/badge/Code%20Links-182-2ea44f.svg?style=flat-square&logo=github)](#papers-20252026)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/JiwenJ/Awesome-Loop/pulls)
 
-A curated list of papers and code on **looped Transformers**, **recurrent-depth language models**, and **recursive reasoning**, newest first. It covers architecture, theory, training stability, adaptive depth, mechanistic analysis, inference systems, and multimodal applications. Core looped Transformers and related recursive reasoners are labeled separately.
+Papers and code on **looped Transformers**, **recurrent-depth language models**, and **recursive reasoning**.
+
+[Browse by topic](#browse-by-topic) · [Latest papers](#2026) · [Full timeline](#papers-20252026) · [Reading guide](#reading-guide)
 
 </div>
+
+## Browse by topic
+
+| Topic | Representative papers |
+| :--- | :--- |
+| ![Foundations and theory](https://img.shields.io/badge/Foundations%20%26%20Theory-314B74?style=flat-square) | [Reasoning with Latent Thoughts](https://arxiv.org/abs/2502.17416) · [Chain of Thought vs. Latent Thought](https://arxiv.org/abs/2509.25239) · [Looped Transformers for Length Generalization](https://arxiv.org/abs/2409.15647) |
+| ![Architecture and pretraining](https://img.shields.io/badge/Architecture%20%26%20Pretraining-254A84?style=flat-square) | [Huginn](https://arxiv.org/abs/2502.05171) · [Ouro](https://arxiv.org/abs/2510.25741) · [Recurloop](https://arxiv.org/abs/2612.03907) |
+| ![Optimization and scaling](https://img.shields.io/badge/Optimization%20%26%20Scaling-0E625E?style=flat-square) | [Iso-Depth Scaling Laws](https://arxiv.org/abs/2604.21106) · [Truncate or Not?](https://arxiv.org/abs/2610.26030) · [Sparrow](https://arxiv.org/abs/2611.31513) · [LoopAda](https://arxiv.org/abs/2611.35881) |
+| ![Checkpoint adaptation](https://img.shields.io/badge/Checkpoint%20Adaptation-7E4267?style=flat-square) | [Retrofitted Recurrence](https://arxiv.org/abs/2511.07384) · [Closing the Loop](https://arxiv.org/abs/2610.00673) · [There Is No Free Loop](https://arxiv.org/abs/2610.42030) · [Continual Pretraining and Forgetting](https://vincentlarkin.com/papers/looped-forgetting.html) |
+| ![Adaptive depth](https://img.shields.io/badge/Adaptive%20Depth-624A88?style=flat-square) | [Mixture of Recursions](https://arxiv.org/abs/2507.10524) · [LoopFormer](https://arxiv.org/abs/2602.11451) · [Spherical Fixed-Point Reasoners](https://arxiv.org/abs/2610.25646) |
+| ![Serving and memory](https://img.shields.io/badge/Serving%20%26%20Memory-225A6B?style=flat-square) | [MELT](https://arxiv.org/abs/2605.07721) · [LoopSpec](https://arxiv.org/abs/2609.17184) · [DLA](https://arxiv.org/abs/2612.02990) · [CED-Loop](https://arxiv.org/abs/2612.07005) |
+| ![Analysis and diagnostics](https://img.shields.io/badge/Analysis%20%26%20Diagnostics-785538?style=flat-square) | [Mechanistic Analysis of Looped Reasoning LMs](https://arxiv.org/abs/2604.11791) · [Shared Weights, Selected Computations](https://arxiv.org/abs/2609.39892) · [LoopTitan](https://arxiv.org/abs/2611.34821) |
+| ![Reasoners and applications](https://img.shields.io/badge/Reasoners%20%26%20Applications-694D60?style=flat-square) | [HRM](https://arxiv.org/abs/2506.21734) · [TRM](https://arxiv.org/abs/2510.04871) · [Loop2Vec](https://arxiv.org/abs/2612.07682) · [LoopDrive](https://arxiv.org/abs/2612.06316) |
 
 ## Contents
 
@@ -25,9 +40,18 @@ A curated list of papers and code on **looped Transformers**, **recurrent-depth 
 
 **600 papers · 182 entries with code** · 472 Core / 123 Related / 5 Survey.
 
-The timeline contains **589 dated papers**; [11 confirmed publications with unresolved dates](#confirmed-publications-with-unresolved-dates) complete the main catalog. The [12 earlier preprints](#earlier-preprints-with-2025-venues) are excluded from that count.
+The catalog includes **589 dated papers** and [11 publications with unresolved dates](#confirmed-publications-with-unresolved-dates). The [2025 venue appendix](#earlier-preprints-with-2025-venues) lists 12 additional works by their original preprint dates.
 
-**Core** covers shared Transformer computation across depth; **Related** covers selected recursive reasoners and depth-sharing alternatives; **Survey** covers reviews and position papers. Dates retain their verified day or month precision. [Scope, date conventions, and code policy →](docs/reading-guide.md#scope-and-inclusion-policy)
+<details>
+<summary><strong>Scope, dates, and link labels</strong></summary>
+
+- **Core** covers shared Transformer computation across depth. **Related** covers selected recursive reasoners and depth-sharing alternatives. **Survey** covers reviews and position papers.
+- Entries follow the first public date, most recent first. Same-day entries are alphabetical by title. Dates show the verified day or month.
+- **Code** links to an author- or paper-linked implementation. **Project** and **Model** point to project pages and model releases.
+
+[Full inclusion and date policy](docs/reading-guide.md#scope-and-inclusion-policy)
+
+</details>
 
 ### 2026
 
@@ -783,10 +807,7 @@ These 10 works are relevant to a 2025 reading list, but their arXiv originals ap
 <a id="suggested-reading-order"></a>
 ## Reading guide
 
-Start with the [suggested reading order](docs/reading-guide.md#suggested-reading-order), or consult the [scope and inclusion policy](docs/reading-guide.md#scope-and-inclusion-policy) and [date conventions](docs/reading-guide.md#date-conventions-and-ordering).
-
-- **Continued pretraining and checkpoint conversion.** Compare [Retrofitted Recurrence](https://arxiv.org/abs/2511.07384), [Closing the Loop](https://arxiv.org/abs/2610.00673), and [There Is No Free Loop](https://arxiv.org/abs/2610.42030). Use [Do Looped Transformers Forget More?](https://vincentlarkin.com/papers/looped-forgetting.html) for retention during continual pretraining.
-- **Optimization and scaling.** Read [Iso-Depth Scaling Laws](https://arxiv.org/abs/2604.21106) and [Truncate or Not?](https://arxiv.org/abs/2610.26030) for scaling experiments using MuonH, [Sparrow](https://arxiv.org/abs/2611.31513) for matrix updates derived from recurrent stability conditions, and [LoopAda](https://arxiv.org/abs/2611.35881) for per-visit gradient statistics in looped regression networks.
+Use the [suggested reading order](docs/reading-guide.md#suggested-reading-order) for a guided introduction, the [topic index](#browse-by-topic) for papers by research area, and the [date conventions](docs/reading-guide.md#date-conventions-and-ordering) when contributing entries.
 
 ## Contributing
 
