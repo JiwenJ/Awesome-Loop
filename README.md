@@ -38,7 +38,7 @@ Papers and code on **looped Transformers**, **recurrent-depth language models**,
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Checkpoint%20Adaptation-7E4267?style=flat-square" alt="Checkpoint adaptation" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2511.07384">Retrofitted Recurrence</a> · <a href="https://arxiv.org/abs/2610.00673">Closing the Loop</a> · <a href="https://arxiv.org/abs/2612.13385">MiMiMo (Xiaomi)</a> · <a href="https://arxiv.org/abs/2610.42030">There Is No Free Loop</a> · <a href="https://vincentlarkin.com/papers/looped-forgetting.html">Continual Pretraining and Forgetting</a></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2612.13385">MiMiMo (Xiaomi)</a> · <a href="https://vincentlarkin.com/papers/looped-forgetting.html">Continual Pretraining and Forgetting</a> · <a href="https://arxiv.org/abs/2610.42030">There Is No Free Loop</a> · <a href="https://arxiv.org/abs/2610.00673">Closing the Loop</a> · <a href="https://arxiv.org/abs/2511.07384">Retrofitted Recurrence</a></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Adaptive%20Depth-624A88?style=flat-square" alt="Adaptive depth" align="middle"></td>
@@ -78,7 +78,7 @@ The catalog includes **635 dated papers** and [8 publications with unresolved da
 <summary><strong>Scope, dates, and link labels</strong></summary>
 
 - **Core** covers shared Transformer computation across depth. **Related** covers selected recursive reasoners and depth-sharing alternatives. **Survey** covers reviews and position papers.
-- Entries follow the first public date, most recent first. Same-day entries are alphabetical by title. Dates show the verified day or month.
+- Entries are newest first by arXiv v1 submission date (UTC) or the verified publication date for other papers. Same-day entries are alphabetical by title.
 - **Code** links to an author- or paper-linked implementation. **Project** and **Model** point to project pages and model releases.
 
 [Full inclusion and date policy](docs/reading-guide.md#scope-and-inclusion-policy)
@@ -101,7 +101,7 @@ The catalog includes **635 dated papers** and [8 publications with unresolved da
 | 2026-12-08 | Core · Application | [Looped Foundation Transformer for Video Geometry](https://arxiv.org/abs/2612.12494) [Code](https://github.com/HorizonRobotics/LoFT) [Project](https://horizonrobotics.github.io/robot_lab/loft/) | Uses two weight-shared loops for temporal feature aggregation and camera-state refinement, feeding pose and field-of-view estimates back across iterations. |
 | 2026-12-08 | Survey | [Looped Transformers: From Parameter Sharing to Useful Computation](https://www.preprints.org/manuscript/202612.0738) | Surveys how shared-depth architecture, learning objectives, execution choices, and evaluation budgets affect the value of recurrent computation. |
 | 2026-12-08 | Core · Application/analysis | [RiboLoop: A parameter-efficient and interpretable RNA foundation Model](https://arxiv.org/abs/2612.12434) [Code](https://github.com/mbzuai-pai/RiboLoop) | Shares Transformer layers across depth in RNA sequence encoders and compares how structure and function readouts change across successive loops. |
-| 2026-12-08 | Core · Training/scaling | [Scaling Looped Language Models: Regularization and Efficiency in Depth](https://arxiv.org/abs/2612.13385) | Xiaomi and SJTU compare ways to repeat a 22-layer block of a pretrained 700B-scale MoE during agentic SFT. MiMiMo ties routed experts across passes, adding 0.74% parameters, and is compared with depth upcycling and the unlooped model. |
+| 2026-12-08 | Core · Training/scaling | [Scaling Looped Language Models: Regularization and Efficiency in Depth](https://arxiv.org/abs/2612.13385) | Xiaomi and SJTU compare ways to repeat a 22-layer block of a pretrained 700B-scale MoE during agentic SFT. MiMiMo ties routed experts across passes, adding 0.74% parameters, and is compared with depth upcycling and the unlooped model. [Team announcement](https://x.com/_LuoFuli/status/2130664768520528242) on 2026-12-09. |
 | 2026-12-07 | Core · Analysis/retrofitting | [Latent Depth Recursion Reveals Post-Training Dynamics in Multimodal LLMs](https://arxiv.org/abs/2612.11435) | Replays contiguous blocks in multimodal language models under fixed depth budgets, using the resulting performance profiles to track how SFT and RL affect latent recursion. |
 | 2026-12-07 | Core · Application/diffusion | [Looped Conditioning for Generative Image Restoration](https://arxiv.org/abs/2612.10918) | Reuses an attention-and-FFN block to refine conditioning slots for image restoration, then maps those slots back to the native interface of a frozen diffusion Transformer. |
 | 2026-12-07 | Core · Systems | [LoopMax: Aggressive Speculative Decoding for Looped Transformers](https://arxiv.org/abs/2612.11533) [Code](https://github.com/haiquanlu/LoopMax) | Reuses target weights and final-loop prefix KV states to draft parallel shallow blocks, then verifies multiple draft blocks across recurrent depths. |
@@ -890,7 +890,7 @@ Use the [suggested reading order](docs/reading-guide.md#suggested-reading-order)
 
 Issues and PRs are welcome. For each paper, include:
 
-- A primary paper URL and first-public date at its verified precision.
+- A primary paper URL and a date following the [date conventions](docs/reading-guide.md#date-conventions-and-ordering).
 - A brief explanation of what is looped and the appropriate Core / Related / Survey track.
 - Author- or paper-linked public code, when available.
 
