@@ -1,13 +1,15 @@
 # Awesome Loop: reading guide
 
-[← Back to the paper list](../README.md#papers-20252026)
+[← Back to papers and resources](../README.md#papers-and-resources)
 
 ## Suggested reading order
 
-These papers follow the [full timeline](../README.md#papers-20252026), newest first. Use the questions to find a starting point or [browse by topic](../README.md#browse-by-topic) for more papers.
+These selections follow the [full timeline](../README.md#papers-and-resources), newest first. Use the questions to find a starting point or [browse by topic](../README.md#browse-by-topic) for more papers and resources.
 
-| Date | Topic | Paper | Reading question |
+| Date | Topic | Title | Reading question |
 | :---: | :--- | :--- | :--- |
+| 2026-11-23 | Scaling · Resource | [GLM-5.4](https://z.ai/blog/glm-5.4?lang=en) | How does scaling the number of shared passes compare with adding parameters? |
+| 2026-11-20 | Architecture · Resource | [Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) | How do three passes through the middle layers affect generated token counts and reasoning traces? |
 | 2026-09-15 | Serving | [LoopSpec](https://arxiv.org/abs/2609.17184) | How do early loops draft tokens while deeper loops verify them? |
 | 2026-09-01 | Scaling | [SMELT](https://arxiv.org/abs/2609.01343) | How does a looped MoE compare with an unlooped MoE at matched FLOPs, non-embedding parameters and KV cache size? |
 | 2026-07-17 | Scaling | [Loop the Loopies!](https://arxiv.org/abs/2607.16051) | Which architecture and post-training choices matter when training compute is fixed? |
@@ -36,17 +38,21 @@ These papers follow the [full timeline](../README.md#papers-20252026), newest fi
 
 Ordinary autoregressive decoding, chain-of-thought generation, agent/tool feedback loops, diffusion denoising schedules alone, and recurrence over sequence time alone do not qualify as core Loop research. A paper that merely mentions a looped model is insufficient. Compare parameter count, training FLOPs, inference FLOPs, cache memory, data, and tuning separately: parameter efficiency alone does not establish compute efficiency.
 
-**Code** links are author- or paper-linked implementations. **Project** and **Model** links are labeled separately. A missing Code link means no public author implementation is listed; it does not establish that none exists. Community implementations are not relabeled as official code.
+**Resource** marks an article, tutorial, experiment, model release, poster or software change that documents a looped model or method. The track also identifies the resource type.
+
+**Code** links point to implementations provided or linked by the authors. **Project** and **Model** links are labeled separately. A missing Code link means no public author implementation is listed; it does not establish that none exists. Community implementations are not relabeled as official code.
 
 ## Date conventions and ordering
 
 - Use the arXiv **v1 submission date in UTC**. Keep the documented original date when arXiv explicitly identifies two records as versions of the same work. Link both versions in one row.
+- Papers first posted before 2025 and published at a 2025 venue appear in their original year and month. The track lists the venue, and each paper counts once.
 - For other papers, use the earliest verified public version. On OpenReview, check the [first public date](https://docs.openreview.net/getting-started/frequently-asked-questions/how-do-i-locate-the-date-a-submission-is-made-public) (`odate`, UTC). A private submission or a decision can precede public access. Keep links to later proceedings in the same row.
 - Preserve month-only dates as `YYYY-MM` and place them after all exact dates for that month. Label journal issue dates when the first online date is unknown.
 - If the only reliable date is when IEEE Xplore added the paper, link that record and label it **Indexed by IEEE Xplore**. Keep works with no verifiable date in a separate table until a source is available.
-- Sort the timeline, earlier preprints, reading guide and each topic's links from newest to oldest. Sort same-day papers alphabetically by full title, ignoring case. Order topic rows by the first paper in each row. Use the same date for a paper wherever it appears.
-- Date resources by the release, presentation or article itself. A later announcement leaves the paper's position unchanged.
+- Date each resource by its own publication, release, presentation or merge. If a paper has a later tutorial or model release, keep the paper at its original date and place the resource at its own date.
+- List papers and resources together in the same monthly table, newest first. Sort all entries from the same day alphabetically by full title, ignoring case and type.
+- Use the same order for the reading guide and each topic's links. Order topics by their newest entry. Use each entry's date consistently across the repository.
 
 ## Contributing
 
-Issues and PRs are welcome. Include the primary paper URL, date source, a brief explanation of what is looped, the Core, Related or Survey label, and any author-linked implementation. Check earlier titles and versions, insert the work in its original month and update the counts and badges. Check the two neighboring rows and any links to the paper in the topic index or reading guide.
+Issues and PRs are welcome. Include the primary URL, a date source, a brief explanation of the loop mechanism or resource, and any author-linked implementation. Choose Core, Related or Survey for papers first posted in 2025 or 2026. For earlier papers, use Paper followed by the 2025 venue. For a resource, use Resource followed by its type. Check earlier titles and versions, insert the entry in its original month and update the counts and badges. Check the two neighboring rows and any links in the topic index or reading guide.

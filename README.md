@@ -4,13 +4,14 @@
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
 [![GitHub](https://img.shields.io/badge/GitHub-JiwenJ%2FAwesome--Loop-181717.svg?style=flat-square&logo=github)](https://github.com/JiwenJ/Awesome-Loop)
-[![Papers](https://img.shields.io/badge/Papers-779-b31b1b.svg?style=flat-square&logo=arxiv&logoColor=white)](#papers-20252026)
-[![Code Links](https://img.shields.io/badge/Code%20Links-256-2ea44f.svg?style=flat-square&logo=github)](#papers-20252026)
+[![Papers](https://img.shields.io/badge/Papers-793-b31b1b.svg?style=flat-square&logo=arxiv&logoColor=white)](#papers-and-resources)
+[![Resources](https://img.shields.io/badge/Resources-23-225A6B.svg?style=flat-square)](#papers-and-resources)
+[![Code Links](https://img.shields.io/badge/Code%20Links-270-2ea44f.svg?style=flat-square&logo=github)](#papers-and-resources)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square)](https://github.com/JiwenJ/Awesome-Loop/pulls)
 
 Papers, code, and resources on **looped Transformers**, **recurrent-depth language models**, and **recursive reasoning**.
 
-[Latest papers](#2026) · [Full timeline](#papers-20252026) · [Browse by topic](#browse-by-topic) · [Resources](#resources) · [Reading guide](#reading-guide)
+[Latest entries](#2026) · [By month](#contents) · [Browse by topic](#browse-by-topic) · [Reading guide](#reading-guide)
 
 </div>
 
@@ -20,7 +21,7 @@ Papers, code, and resources on **looped Transformers**, **recurrent-depth langua
   <thead>
     <tr>
       <th align="center" valign="middle">Topic</th>
-      <th align="left" valign="middle">Representative papers (newest first)</th>
+      <th align="left" valign="middle">Selected papers and resources (newest first)</th>
     </tr>
   </thead>
   <tbody>
@@ -46,11 +47,11 @@ Papers, code, and resources on **looped Transformers**, **recurrent-depth langua
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Architecture%20%26%20Pretraining-254A84?style=flat-square" alt="Architecture and pretraining" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2612.03907">Recurloop</a>&nbsp;<sub>2026-12-02</sub> · <a href="https://arxiv.org/abs/2610.12582">Elastic Latent Recurrence</a>&nbsp;<sub>2026-10-08</sub> · <a href="https://arxiv.org/abs/2603.16733">IQuest-Coder-V1</a>&nbsp;<sub>2026-03-17</sub> · <a href="https://arxiv.org/abs/2510.25741">Ouro</a>&nbsp;<sub>2025-10-29</sub> · <a href="https://arxiv.org/abs/2502.05171">Huginn</a>&nbsp;<sub>2025-02-07</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2612.03907">Recurloop</a>&nbsp;<sub>2026-12-02</sub> · <a href="https://thinkingmachines.ai/news/inkling-2-mini/">Inkling 2 Mini</a>&nbsp;<sub>2026-11-20</sub> · <a href="https://arxiv.org/abs/2610.12582">Elastic Latent Recurrence</a>&nbsp;<sub>2026-10-08</sub> · <a href="https://arxiv.org/abs/2603.16733">IQuest-Coder-V1</a>&nbsp;<sub>2026-03-17</sub> · <a href="https://arxiv.org/abs/2510.25741">Ouro</a>&nbsp;<sub>2025-10-29</sub> · <a href="https://arxiv.org/abs/2502.05171">Huginn</a>&nbsp;<sub>2025-02-07</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Scaling%20%26%20Transfer-0E625E?style=flat-square" alt="Scaling and transfer" align="middle"></td>
-      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2611.36567">Loo-P beyond Language</a>&nbsp;<sub>2026-11-26</sub> · <a href="https://arxiv.org/abs/2610.26030">Truncate or Not?</a>&nbsp;<sub>2026-10-19</sub> · <a href="https://arxiv.org/abs/2606.18524">Loop-μP</a>&nbsp;<sub>2026-06-16</sub> · <a href="https://arxiv.org/abs/2604.21106">Iso-Depth Scaling Laws</a>&nbsp;<sub>2026-04-22</sub></td>
+      <td align="left" valign="middle"><a href="https://arxiv.org/abs/2611.36567">Loo-P beyond Language</a>&nbsp;<sub>2026-11-26</sub> · <a href="https://z.ai/blog/glm-5.4?lang=en">GLM-5.4</a>&nbsp;<sub>2026-11-23</sub> · <a href="https://arxiv.org/abs/2610.26030">Truncate or Not?</a>&nbsp;<sub>2026-10-19</sub> · <a href="https://arxiv.org/abs/2606.18524">Loop-μP</a>&nbsp;<sub>2026-06-16</sub> · <a href="https://arxiv.org/abs/2604.21106">Iso-Depth Scaling Laws</a>&nbsp;<sub>2026-04-22</sub></td>
     </tr>
     <tr>
       <td align="center" valign="middle"><img src="https://img.shields.io/badge/Gradients%20%26%20Optimizers-496220?style=flat-square" alt="Gradients and optimizers" align="middle"></td>
@@ -65,28 +66,31 @@ Papers, code, and resources on **looped Transformers**, **recurrent-depth langua
 
 ## Contents
 
-| Section | Jump to |
+| Year | Month |
 | :---: | :--- |
-| [2026](#2026)&nbsp;(663) | [Dec](#december-2026) · [Nov](#november-2026) · [Oct](#october-2026) · [Sep](#september-2026) · [Aug](#august-2026) · [Jul](#july-2026) · [Jun](#june-2026) · [May](#may-2026) · [Apr](#april-2026) · [Mar](#march-2026) · [Feb](#february-2026) · [Jan](#january-2026) |
-| [2025](#2025)&nbsp;(116) | [Dec](#december-2025) · [Nov](#november-2025) · [Oct](#october-2025) · [Sep](#september-2025) · [Aug](#august-2025) · [Jul](#july-2025) · [Jun](#june-2025) · [May](#may-2025) · [Apr](#april-2025) · [Mar](#march-2025) · [Feb](#february-2025) · [Jan](#january-2025) |
-| [Earlier preprints](#earlier-preprints-with-2025-venues)&nbsp;(14) | Papers first posted before 2025 and published at a 2025 venue |
-| [Resources](#resources)&nbsp;(23) | Model releases, training experiments, tutorials, and posters |
-| Reading guide | [Scope](docs/reading-guide.md#scope-and-inclusion-policy) · [Suggested reading](docs/reading-guide.md#suggested-reading-order) · [Date conventions](docs/reading-guide.md#date-conventions-and-ordering) · [Contributing](#contributing) |
+| [2026](#2026)&nbsp;(680) | [Dec](#december-2026) · [Nov](#november-2026) · [Oct](#october-2026) · [Sep](#september-2026) · [Aug](#august-2026) · [Jul](#july-2026) · [Jun](#june-2026) · [May](#may-2026) · [Apr](#april-2026) · [Mar](#march-2026) · [Feb](#february-2026) · [Jan](#january-2026) |
+| [2025](#2025)&nbsp;(122) | [Dec](#december-2025) · [Nov](#november-2025) · [Oct](#october-2025) · [Sep](#september-2025) · [Aug](#august-2025) · [Jul](#july-2025) · [Jun](#june-2025) · [May](#may-2025) · [Apr](#april-2025) · [Mar](#march-2025) · [Feb](#february-2025) · [Jan](#january-2025) |
+| [2024](#2024)&nbsp;(12) | [Nov](#november-2024) · [Oct](#october-2024) · [Sep](#september-2024) · [Jul](#july-2024) · [Mar](#march-2024) · [Feb](#february-2024) |
+| [2023](#2023)&nbsp;(2) | [Oct](#october-2023) · [Aug](#august-2023) |
 
-## Papers: 2025–2026
+<a id="papers-20252026"></a><a id="resources"></a>
 
-**779 papers · 256 entries with code** · 592 Core / 177 Related / 10 Survey.
+## Papers and resources
 
-All 779 papers are listed **newest first**. Papers from the same day are sorted alphabetically by title. The [2025 venue appendix](#earlier-preprints-with-2025-venues) lists 14 earlier preprints separately.
+**816 entries** · 793 papers · 23 resources · 270 code links.
+
+Papers and resources share one timeline, **newest first**. Entries from the same day are sorted alphabetically by full title. Month-only entries follow the dated entries in their month.
 
 <details>
 <summary><strong>Scope, dates, and link labels</strong></summary>
 
 - **Core** covers shared Transformer computation across depth. **Related** covers selected recursive reasoners and depth-sharing alternatives. **Survey** covers reviews and position papers.
-- The timeline, topic index and reading guide use the same paper dates. Topics are ordered by their newest paper.
+- **2025–2026** includes 779 papers (592 Core, 177 Related, 10 Survey) and 23 resources. The 14 papers from **2024 and 2023** appear under their original arXiv dates with their 2025 venues.
+- **Resource** marks model releases, articles, experiments, tutorials, posters and software changes. Each uses its own release, publication, presentation or merge date.
+- The timeline, topic index and reading guide use the same dates. Topics are ordered by their newest entry.
 - Use the arXiv v1 submission date (UTC) or the earliest verified publication date for other papers. OpenReview manuscripts use the [first public date](https://docs.openreview.net/getting-started/frequently-asked-questions/how-do-i-locate-the-date-a-submission-is-made-public) (`odate`, UTC) when no arXiv version is available. Public submissions are listed as preprints.
-- Month-only entries appear last in their month. Links labeled **Indexed by IEEE Xplore** or **Issue date** identify the date used when an earlier public version could not be verified.
-- **Code** links to an author- or paper-linked implementation. **Project**, **Model**, **Data**, and **Demo** identify other artifacts. The counts above cover the main paper catalog only.
+- Links labeled **Indexed by IEEE Xplore** or **Issue date** identify the date used when an earlier public version could not be verified.
+- **Code** links to an implementation provided or linked by the authors. **Project**, **Model**, **Data**, and **Demo** identify other artifacts.
 
 [Full inclusion and date policy](docs/reading-guide.md#scope-and-inclusion-policy)
 
@@ -96,11 +100,12 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### December 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-12-10 | Core · Quantization/retrofitting | [LoopBit: Low-Bit Looped LLMs Whose Loops Learn to Refine](https://arxiv.org/abs/2612.15928) | Distills a dense checkpoint into a shared ternary core with a low-rank correction for each refinement pass. Loop-only reinforcement learning updates those corrections while preserving the single-pass model. |
 | 2026-12-10 | Core · Systems/KV cache | [LoopExit: Prefill Early Exit with Cache Sharing for Looped Transformers](https://arxiv.org/abs/2612.17080) | Stops most prompt tokens halfway through the recurrent core, shares the midpoint KV cache with later rounds, and retains every loop for decoding. Tests both checkpoint conversion and pretraining. |
 | 2026-12-10 | Core · Latent communication | [Thinking is Talking: Looped Transformers Natively Support Latent Communication](https://arxiv.org/abs/2612.16395) [Project](https://11isnotavailable.github.io/Thinking-is-Talking/) | Passes intermediate states between instances of a looped model and tests which recurrent interfaces let a receiver resume reasoning at different depths. |
+| 2026-12-10 | Resource · Tutorial | [What Is a Looped Transformer? Architecture, Training, Uses](https://www.datacamp.com/tutorial/looped-transformer) | Illustrates what changes between passes through shared layers and introduces the training and inference costs of recurrent depth. |
 | 2026-12-09 | Core · Training/adaptive depth | [Direct Mixture Optimization: Your Looped Language Model is Secretly a Finite Mixture Model](https://arxiv.org/abs/2612.14712) | Trains a depth router by maximizing the likelihood of the mixture of next-token distributions across loop exits. Also studies asynchronous KV completion during adaptive decoding. |
 | 2026-12-09 | Core · Application/architecture | [LoopChem: Addressing Representation Alignment and Derivation-State Decay across Loops in Molecular String Generation](https://arxiv.org/abs/2612.14519) | Reuses a Transformer block for molecular strings and tests per-loop position signals, state alignment, and convergence-based stopping for recurrent decoding. |
 | 2026-12-09 | Core · Systems | [LoopDAS: Delta-Guided Activation Sparsity for Efficient Inference in Looped Language Models](https://arxiv.org/abs/2612.15005) | Caches shared projection results across loops, applies sparse updates selected from activation differences, and calibrates rotations for those cross-loop differences. |
@@ -156,7 +161,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### November 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-11-30 | Core · Architecture/attention recurrence | [Closing the Loop with Fixed-Point Self-Attention](https://arxiv.org/abs/2611.40535) | Repeats the self-attention update within each layer, recomputing queries and keys from the evolving state while holding values fixed, and stops near a fixed point. |
 | 2026-11-30 | Core · Retrofitting | [Evolving Loop Programs: Discovering How Frozen Transformers Should Loop](https://arxiv.org/abs/2611.41108) [Code](https://github.com/vibe-hust/elp_code) [Project](https://vibe-hust.github.io/elp_page/) | Searches for executable programs that choose which frozen Transformer blocks repeat and how states are updated, then evaluates the frozen programs across image, video, and text models. |
@@ -198,6 +203,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2026-11-23 | Core · Systems/training | [A Pipeline-Parallel System for Depth-Recurrent Models](https://arxiv.org/abs/2611.30581) | Loop-PP schedules repeated visits to pipeline stages in interleaved 1F1B while keeping shared weights in place, measuring memory and throughput in looped MoE training. |
 | 2026-11-23 | Related · Token recurrence | [Attention Latent Feedback](https://arxiv.org/abs/2611.31154) [Code](https://github.com/xjxyys/ALF) [Project](https://xjxyys.github.io/attention-latent-feedback/) | Uses deeper states from the preceding token as attention inputs to shallower sublayers and unrolls the cross-token feedback into parallel training passes. |
 | 2026-11-23 | Core · Diffusion/architecture | [DyLoMo-DiT: Dynamic Looped Mixture-of-Experts Diffusion Transformers](https://arxiv.org/abs/2611.30844) [Code](https://github.com/OneBoxCream/DyLoMo-DiT) [Project](https://oneboxcream.github.io/DyLoMo-DiT/) | Reuses middle diffusion Transformer blocks with sparse experts and allocates a noise-dependent number of passes within each denoising step. |
+| 2026-11-23 | Resource · Lab article | [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://z.ai/blog/glm-5.4?lang=en) | Z.ai describes scaling both model size and the number of passes through a shared block, with observations from long coding tasks. |
 | 2026-11-23 | Core · Theory/training | [How to build and train your recurrent-depth model: A fixed-point perspective](https://arxiv.org/abs/2611.31513) [Code](https://github.com/tmpethick/sparrow) | Connects input injection to Halpern fixed-point iteration, proves convergence with truncated backpropagation under operator constraints, and derives parameter-group updates for the Sparrow optimizer. |
 | 2026-11-23 | Core · Systems | [PackLoop: Row-Packed Self-Speculative Decoding for Looped Language Models under Concurrency](https://arxiv.org/abs/2611.30205) | Packs speculative positions into KV rows already read by other tokens and evaluates exact self-speculative decoding under concurrent requests. |
 | 2026-11-23 | Core · Adaptive depth/systems | [SwiftLoop: Selective Refinement for Adaptive Implicit Reasoning in Looped Transformers](https://arxiv.org/abs/2611.31481) | Learns which token positions can stop updating while keeping their KV available to later passes, with hindsight supervision for the freezing policy. |
@@ -210,14 +216,17 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2026-11-22 | Core · Application/adaptive depth | [MoR4Rec: Mixture-of-Recursion for Sequential Recommendation](https://arxiv.org/abs/2611.29462) | Routes items through different numbers of passes of a shared Transformer block with recursion-aware KV reuse for sequential recommendation. |
 | 2026-11-22 | Core · Analysis | [What Makes Recurrence Generalize Across Lengths?](https://arxiv.org/abs/2611.29171) | Tests how operation tokenization and positional encoding affect state-tracking length generalization in weight-tied and untied Transformers. |
 | 2026-11-21 | Core · Training/distillation | [Bridging Teacher-Student Capability Gaps with Recurrent Computation](https://arxiv.org/abs/2611.28603) | Compares shared-depth and cross-token recurrence as ways to increase student computation during distillation, tracking teacher-size effects in pretraining and math post-training. |
+| 2026-11-21 | Resource · Technical walkthrough | [Looped Transformers: Compute-Matched Scaling, Training Gradients, and Internal Circuits](https://www.falcary.com/blogs/looped-transformers/) | Chaoran Feng connects compute-matched scaling studies with gradient truncation and experiments that probe what successive loops compute. |
 | 2026-11-21 | Core · Application/architecture | [LoopSight: Looped Vision Transformers with Gated Prediction Memory](https://arxiv.org/abs/2611.28575) [Code](https://github.com/feufhd/LoopSight) | Separates a looped ViT's computation state from a gated prediction memory and studies how many shared passes remain useful on visual reasoning tasks. |
 | 2026-11-21 | Core · Systems/compression | [One Million Tokens in 20GB: Calibration-Free 2-Bit SRFT KV-Cache Compression for Looped MoE Inference on Apple Silicon](https://arxiv.org/abs/2611.29092) [Code](https://github.com/aminems/inkling-1m-mlx) | Combines bounded local buffers with calibration-free SRFT quantization of global-prefix KV states and custom Metal decoding kernels for long-context looped MoE inference on Apple Silicon. |
 | 2026-11-21 | Core · Application | [R2WM: Recursive Reasoning Wireless Model for Long-Horizon mmWave Beam Prediction](https://arxiv.org/abs/2611.28774) | Repeatedly applies a shared causal-attention backbone to coupled latent and prediction states before decoding future beams for mmWave prediction. |
 | 2026-11-21 | Core · Analysis | [When do stored facts become available in looped transformers?](https://arxiv.org/abs/2611.28808) | Uses tuned lenses and controlled factual tasks to measure when stored information becomes readable in looped versus untied Transformers at matched unrolled depth. |
 | 2026-11-21 | Related · Recursive reasoning/analysis | [When Wrong Answers Remain Unsettled: Failure Dynamics in Recurrent Reasoners](https://arxiv.org/abs/2611.28971) | Measures whether incorrect HRM puzzle predictions stabilize under added iterations, comparing additional recurrence with perturbing and reselecting candidate answers. |
+| 2026-11-20 | Resource · Lab article | [Introducing Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) [Model](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Thinking Machines describes the three-pass middle stack, measures generated tokens, and studies how internal computation affects reasoning trace monitoring. |
 | 2026-11-20 | Related · Recurrent adapters | [Mixture of Latent Recursions for Low-Rank Adaptation](https://arxiv.org/abs/2611.27823) | Reapplies a shared low-rank transformation between LoRA projections and uses a token-level router to allocate different recursion depths. |
 | 2026-11-20 | Core · Training/architecture | [Model Carving: Training Transformers That Optimize Their Own Topology](https://arxiv.org/abs/2611.27962) [Code](https://github.com/KadenZheng/model-carving) [Project](https://kadenzheng.com/model-carving/) | Learns gates for sublayer applications during pretraining, including per-loop gates for shared Transformer stacks, and compares the resulting architectures under matched training compute. |
 | 2026-11-20 | Core · Architecture/theory | [Specialized Large Language Models for Markovian Reasoning: Structural Cache Compression, Transition Pretraining, and Dual-Loop Transformers](https://arxiv.org/abs/2611.28285) | Proposes an outer reasoning-state transition with an inner weight-shared Transformer loop, plus a cache layout and training objectives for carrying forward a compact state. |
+| 2026-11-20 | Resource · Model card | [TML-d24-varloop-research](https://thinkingmachines.ai/model-card/tml-d24-varloop-research/) [Model](https://huggingface.co/thinkingmachines/TML-d24-varloop-research) | A 24-layer multimodal MoE repeats its middle 12 layers one to five times. The card reports active computation per pass for experiments on a single checkpoint. |
 | 2026-11-19 | Related · Multimodal analysis | [Depth-Linked Residual Tokens for Multimodal Retrieval and Generation](https://arxiv.org/abs/2611.26752) | Compares coupled residual tokens with repeated passes through the entire language backbone on retrieval and generation tasks, measuring quality and latency across dense and MoE models. |
 | 2026-11-19 | Core · Diffusion language models | [dLoop: Looped Diffusion Language Models via Recurrent Latent Refinement](https://arxiv.org/abs/2611.26275) | Retrofits a diffusion language model with a shared middle block that refines a partially masked sequence within a denoising step before tokens are committed. |
 | 2026-11-19 | Core · Systems | [Fold the Loop: Decoding-Time KV Memory for Looped Vision-Language Models](https://arxiv.org/abs/2611.25369) | Uses exact prefill and shares final visual KV within groups of tied recurrences during decoding, while keeping text KV separate for each pass. |
@@ -268,7 +277,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### October 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-10-30 | Core · Application/adaptive depth | [ElTab: Elastically Looped Tabular Transformers](https://arxiv.org/abs/2610.41819) | Trains one elastic-depth tabular Transformer with randomly sampled early-exit supervision, comparing it with depth-specific looped models and a TabPFN-style reference. |
 | 2026-10-30 | Core · Analysis/scaling | [There Is No Free Loop: When Does Looping a Trained Model Pay for Its Inference Compute?](https://arxiv.org/abs/2610.42030) | Evaluates retrofitted layer looping against both equal-parameter and equal-inference-compute baselines, identifying where the additional recurrent compute pays off in the tested models. |
@@ -460,7 +469,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### September 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-09-30 | Related · Recursive reasoning/systems | [A Tilted Bowl Is Not a Slippery Slope: Compressing Looped Models](https://arxiv.org/abs/2609.39277) | Distinguishes accumulated error in non-settling loops from displaced equilibria in settling loops, then tests adaptive low-bit computation followed by higher-precision finishing on puzzle reasoners. |
 | 2026-09-30 | Core · Training/retrofit | [Closing the Loop: Practical Training Recipes for Looped Language Models](https://arxiv.org/abs/2610.00673) | Develops compute-efficient from-scratch training and a minimal pretrained-model conversion recipe using input mixing and smoothed exit supervision; controls data and token budgets when comparing recurrence with dense baselines. |
@@ -470,6 +479,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2026-09-30 | Core · Architecture/analysis | [Rotate the Loop: Blockwise Conformality for Looped Transformers](https://arxiv.org/abs/2610.14030) | Uses blockwise conformal residual injections to preserve within-group geometry while giving groups different recurrent timescales; studies state tracking and retrieval of earlier information during language modeling. |
 | 2026-09-30 | Core · Scaling | [Scaling Laws for Looped Mixture of Experts](https://arxiv.org/abs/2609.40316) | Fits joint recurrence-sparsity scaling laws and uses them to choose looped MoE configurations under compute and memory constraints. |
 | 2026-09-30 | Core · Analysis | [Shared Weights, Selected Computations: How Looped Transformers Route What Each Loop Does](https://arxiv.org/abs/2609.39892) [Code](https://github.com/wjjpku/howloop) | Uses graph walks and causal patching to show how entering hidden states and attention routing select different computations in a frozen shared loop. |
+| 2026-09-30 | Resource · Training experiments | [Training a Looped Transformer: When to Repeat, Review, and Stop](https://huggingface.co/blog/TiGa-RCE/training-looped-transformers) | Small PyTorch experiments distinguish recurrent passes from optimizer updates and test interference and review schedules when learning tasks in sequence. |
 | 2026-09-30 | Related · Recursive reasoning | [What Limits Recursive Reasoning Models: Optimization, Architecture and Test-Time Scaling](https://arxiv.org/abs/2609.39967) | Controls architecture, gradient horizons, batches, and state updates across recursive reasoning models to isolate sources of optimization and extrapolation gains. |
 | 2026-09-29 | Related · Recursive reasoning/architecture | [BiRRM: Bidirectional Token Mixing for Recurrent Reasoning Models](https://openreview.net/forum?id=q4FCmBLlE0) | Uses tied forward and backward sequence mixers inside a recurrent reasoning block and compares them with causal mixers and self-attention on Sudoku and maze solving. |
 | 2026-09-29 | Core · Application | [Looped Actor: Depth-Recurrent Reasoning Models for Reinforcement Learning](https://arxiv.org/abs/2609.37432) [Code](https://github.com/camail-official/LoopedActor) | Uses a shared transformer policy block with state-dependent convergence stopping to allocate reinforcement-learning decision compute. |
@@ -534,6 +544,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2026-09-03 | Core · Application/adaptive depth | [MoR-ST: content-adaptive recursive computation for efficient vision transformers](https://link.springer.com/article/10.1007/s00371-026-04713-6) | Adapts Mixture-of-Recursions to Swin vision backbones with token-specific recursion depths and early exits, measuring accuracy, parameter, and inference-speed trade-offs on dense and classification tasks. |
 | 2026-09-03 | Core · Architecture | [RecurTrace: Adaptive Latent Reasoning with Loop-Time Memory](https://arxiv.org/abs/2609.03379) | Adds attention over earlier loop states and oracle-supervised halting to a reused middle stack for adaptive latent reasoning. |
 | 2026-09-02 | Related · Shared draft head | [Jina-OCR-v1: Efficient Document Parsing with Speculative Decoding and Dense Verifiable Rewards](https://arxiv.org/abs/2609.03181) [Model](https://huggingface.co/jinaai/jina-ocr-v1) | Reuses one dense FastMTP block across three draft positions in a document parser, then checks the proposed tokens with the main decoder. |
+| 2026-09-02 | Resource · Architecture explainer | [OpenAI Astra and Looped Transformers](https://sebastianraschka.com/blog/2026/openai-astra-looped-transformers.html) | Sebastian Raschka uses Nanbeige4.2's repeated 22-layer stack to explain parameter storage, effective depth, and per-token compute. |
 | 2026-09-02 | Core · Application | [ProgResViT: Progressive Resolution and Width for Adaptive Vision Transformers](https://arxiv.org/abs/2609.03216) [Code](https://github.com/ds-kiel/ProgResViT) | Reuses a vision backbone across progressively higher-resolution and wider rounds with confidence stopping and progress-conditioned fusion. |
 | 2026-09-01 | Core · Training/recursive reasoning | [Diffusion as a Training Curriculum for Timestep-Free Iterative Reasoning](https://arxiv.org/abs/2609.01449) | Adds persistent hidden state to a shared Transformer denoiser and removes timestep conditioning, using diffusion as a training curriculum for anytime iterative Sudoku and maze reasoning. |
 | 2026-09-01 | Core · Retrofit | [Latent Recurrent Thoughts: Recurrent Refinement of Proposed Latents for Reasoning with Frozen LLMs](https://arxiv.org/abs/2609.01117) [Code](https://github.com/czl-david/latent-recurrent-thoughts) | Refines proposed latent thoughts with a small recurrent auxiliary reasoner before a frozen language model decodes the answer. |
@@ -543,7 +554,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### August 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-08-31 | Related · Partial expert sharing | [Improving Parameter Utilization by Sharing Neural Experts Across Layers in Transformers](https://arxiv.org/abs/2609.22199) [EMNLP 2026](https://aclanthology.org/2026.emnlp-main.2304/) | Combines layer-specific experts with a global expert pool accessible at multiple Transformer depths and studies how pool size affects perplexity at fixed active compute. |
 | 2026-08-31 | Core · Theory | [Universal Transformers for Circuit Computations: Perfect Length Generalization in Tiny Transformers](https://arxiv.org/abs/2608.31067) | Constructs a tiny Universal Transformer with depth-aware positions and autonomous stopping that repeatedly reduces well-formed symbolic circuits. |
@@ -585,14 +596,16 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### July 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-07-31 | Core · Retrofit | [Retrofitting Recurrent Depth into a Pretrained Language Model: Installation, Extrapolation, Transfer, and Retention at Two Parameter Budgets](https://arxiv.org/abs/2608.11233) [Code](https://github.com/mshapiro123/recurrent-qwen-svgd) | Installs a shared middle block and re-entry bridge in a pretrained language model and measures procedural transfer, extrapolation, and capability retention. |
+| 2026-07-31 | Resource · Architecture ablations | [Towards Looped Models Done Right, Part I](https://huskydoge.github.io/husky-blog/posts/recursive_models/towards-looped-models-done-right/) | Benhao Huang compares Ouro and Huginn designs by varying the position of the recurrent stack, input injection, and the state carried between passes. |
 | 2026-07-31 | Core · Application/vision | [Towards Modeling Recurrence in Biological Vision with Recurrent Vision Transformers](https://openreview.net/forum?id=c9W94yUtQS) | This CCN extended abstract compares a repeatedly applied vision Transformer layer with untied layers on image recognition and similarity to brain responses. |
 | 2026-07-30 | Core · Architecture | [Looped Transformers with Source-Centered State Evolution](https://arxiv.org/abs/2607.27656) | Uses a learned source anchor and deviation-coordinate recurrence to preserve an exact reference fixed point while retaining input-conditioned computation. |
 | 2026-07-30 | Core · Application | [ReLoop-UME: Recurrent Depth with Learnable Retrieval Registers for Universal Multimodal Embedding](https://arxiv.org/abs/2607.28751) | Reuses a retrieval-forming multimodal block with persistent retrieval registers before producing a universal embedding. |
 | 2026-07-28 | Core · Retrofit/architecture | [Penelope: Localized Latent Recurrence for Efficient Structured Reasoning](https://arxiv.org/abs/2607.25915) | Caches prompt context once and repeatedly applies a selected decoder interval to fixed-size latent memory and readout states, combining time-modulated gated refinement with a CoT-to-latent curriculum. |
 | 2026-07-28 | Core · Application | [Recursive transformers for semiconductor thermo-mechanical reliability](https://arxiv.org/abs/2607.27251) | Compares tiny, depth-recursive, and simple shared-weight Transformers as small-data engineering surrogates for semiconductor thermo-mechanical reliability and Laplace-field prediction, reporting accuracy alongside parameter and FLOP costs. |
+| 2026-07-25 | Resource · Serving | [Ouro support in vLLM](https://github.com/vllm-project/vllm/pull/49786) [Serving guide](https://ouro-llm.github.io/#vllm) | The removal PR and the project guide document the last supported release, the fixed four-pass execution path, and deployment options for older checkpoints. |
 | 2026-07-24 | Core · Architecture | [Nanbeige4.2-3B: Unlocking Agentic Capabilities in a Compact Model](https://arxiv.org/abs/2607.22083) | Reports a compact agentic model pretrained with a reused transformer layer stack, together with instruction and reinforcement post-training. |
 | 2026-07-22 | Related · Recurrent memory | [Memoir: Should a Model Write to Its Memory While It Thinks?](https://arxiv.org/abs/2607.20792) [Code](https://github.com/RightNow-AI/Memoir) | Compares read-only and writable fast memory inside a variable-depth reasoning loop, controlling parameter count and forward compute on associative recall. |
 | 2026-07-22 | Core · Analysis | [When Does Recurrence Become an Algorithm? Convergence Selection in Weight-Tied Looped Transformers](https://arxiv.org/abs/2607.20594) [Code](https://github.com/tongmd/recurrent-circuits) [Project](https://recurrent-circuits.stonezhang.com) | Measures how far the correct prefix advances with each pass on group products and arithmetic. Tests the effect of tightening the loop budget during continued training. |
@@ -606,6 +619,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2026-07-15 | Core · Architecture | [DeepLoop: Depth Scaling for Looped Transformers](https://arxiv.org/abs/2607.13491) [Code](https://github.com/lszshu/DeepLoop) | Adjusts Post-LN residual scaling to account for repeated visits to the same physical transformer blocks. |
 | 2026-07-15 | Core · Analysis/adaptive depth | [Per-Token Fixed-Point Convergence in Depth-Recurrent Transformers](https://arxiv.org/abs/2607.14427) [Code](https://github.com/jlognn/depth-recurrent-convergence) | Measures token-specific fixed-point convergence in a shared-core language model and compares output-stability stopping with a learned router, distinguishing reduced average depth from realized wall-clock speedup. |
 | 2026-07-14 | Related · Recursive reasoning/application | [RecRec: Latent Interests Recursive Reasoning for Sequential Recommendation](https://arxiv.org/abs/2607.12945) | Compresses interaction histories into multiple latent interests and alternates reasoning-state updates with interest refinement through a shared Transformer block, using deep supervision for adjustable recommendation depth. |
+| 2026-07-12 | Resource · Test-time training | [Loop deeper, or adapt? Test-time training in looped transformers](https://alvinzh04.github.io/blog/looped-ttt.html) | Alvin Zhang compares extra recurrent passes with an update to normalization scales, testing when adaptation helps on arithmetic problems. |
 | 2026-07-12 | Related · Recursive reasoning/application | [RecRec: Recursive Refinement for Sequential Recommendation](https://arxiv.org/abs/2607.10541) [Code](https://anonymous.4open.science/r/RecRec-6B67/README.md) | Uses TRM-inspired dual-state recursive MLP updates to refine a compact user-preference representation, with evidence-anchored correction to reduce drift in sequential recommendation. |
 | 2026-07-12 | Core · Theory | [Spectral Margins and Memory Routing in Looped Transformers](https://arxiv.org/abs/2607.10681) [Code](https://github.com/clojure-finance/mythjure) | Studies how carry strength, the loop Jacobian, and LayerNorm affect stability and memory in small Parcae variants trained at fixed or sampled depths. |
 | 2026-07-11 | Related · Looped state-space models | [CHASE: Cache-Hole-Adapted Skip Exit for Looped State-Space Language Models](https://arxiv.org/abs/2607.10110) | Studies depth-looped Mamba and hybrid backbones and adapts training to prevent missing-state errors during recurrent early exits. |
@@ -624,7 +638,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### June 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-06-30 | Core · Training | [Bridging the Gap Between Latent and Explicit Reasoning with Looped Transformers](https://arxiv.org/abs/2606.31779) [Code](https://github.com/yingfan-bot/lotus) | Combines a looped padded transformer with parallel supervision on latent positions to align latent and explicit reasoning steps. |
 | 2026-06-30 | Core · Compression/MoE | [CHERRY: Compressed Hierarchical Experts with Recurrent Representational Yield](https://arxiv.org/abs/2606.31796) | Compresses adjacent Transformer layers and restores effective depth by repeatedly unrolling a shared middle core; combines recurrently compressed models as sparsely gated experts. Evidence is limited to the reported model family and experiments. |
@@ -659,7 +673,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### May 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-05-31 | Core · Architecture | [CART: Context-Anchored Recurrent Transformer -- A Parameter-Efficient Architecture with Learned Stability](https://arxiv.org/abs/2606.01495) [Code](https://github.com/ccapps42/CART) | Anchors a shared recurrent core to precomputed key-value tensors and reports parameter-parity and variable-depth limitations of the resulting language model. |
 | 2026-05-30 | Core · Theory | [Looped Transformers with Layer Normalization Provably Learn the Power Method](https://arxiv.org/abs/2606.00605) | Proves that gradient descent learns power iteration in a looped linear transformer with layer normalization on principal-component prediction. |
@@ -715,8 +729,9 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### April 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
+| 2026-04-29 | Resource · Stability experiments | [Exact Input Writes Improve Stable Looped Language Models](https://huskydoge.github.io/husky-blog/posts/recursive_models/improve-parcae/) [Code](https://github.com/huskydoge/parcae-zoh-exact) | Compares Euler and exact zero-order-hold input updates in a Parcae variant, including implementation details and the cost of each update. |
 | 2026-04-28 | Core · Application/architecture | [ReMoA: Recursive Modular Adaptation via Sparse Latent Refinement in Multimodal Diffusion Models](https://arxiv.org/abs/2604.25299) | ReMoA adds sparse, shared refinement modules to multimodal diffusion attention and traces how their use changes across denoising steps. |
 | 2026-04-24 | Core · Application | [Weight-Tied Adaptive Recursive Vision–Language–Action Transformer for Efficient Multimodal Robotic Control](https://pub.scientificirg.com/index.php/JSAA/article/view/188) | Fuses pretrained visual-language features and proprioception, then repeatedly refines them with weight-tied Transformer layers before predicting continuous robot actions; evaluates offline DROID action prediction. |
 | 2026-04-23 | Core · Architecture | [Hyperloop Transformers](https://arxiv.org/abs/2604.21254) | Adds hyper-connections between applications of a shared middle stack to improve the parameter efficiency of sandwich-style looped language models. |
@@ -725,10 +740,12 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2026-04-21 | Core · Application/training | [LoopCTR: Unlocking the Loop Scaling Power for Click-Through Rate Prediction](https://arxiv.org/abs/2604.19550) | Reuses shared CTR-model layers in a sandwich architecture with hyper-connected residuals and experts, supervising every loop so benefits can be retained with a single inference pass. |
 | 2026-04-20 | Core · Training | [One Step Forward and K Steps Back: Better Reasoning with Denoising Recursion Models](https://arxiv.org/abs/2604.18839) [Code](https://github.com/wwwwwwwwz/DenoisingRecursionModels) | Trains shared-block recursive refinement to reverse target corruption over multiple steps, aligning its training paths with iterative inference. |
 | 2026-04-19 | Related · Recursive reasoning/systems | [LASER: Low-Rank Activation SVD for Efficient Recursion](https://arxiv.org/abs/2604.17224) | Studies low-dimensional activation trajectories in Tiny Recursive Models and tracks a changing low-rank basis to compress activation memory during recursive unrolling. |
+| 2026-04-19 | Resource · Compute accounting | [Loop-Model FLOPs and Memory in an Ablation Chain](https://huskydoge.github.io/husky-blog/posts/recursive_models/loop-cost/) | Works through forward and backward FLOPs, activation storage, truncation, and checkpointing as the recurrent training recipe changes. |
 | 2026-04-18 | Survey · Position/taxonomy | [The Topological Trouble With Transformers](https://arxiv.org/abs/2604.17121) | Reviews state-tracking limits of feedforward Transformers and organizes recurrent and continuous-thought architectures by recurrence axis and input-to-computation ratio, distinguishing depth loops from recurrence across steps. |
 | 2026-04-16 | Core · Theory | [Stability and Generalization in Looped Transformers](https://arxiv.org/abs/2604.15259) [Code](https://github.com/ashlab11/generalization) | Analyzes fixed-point reachability, input dependence, and geometry to explain how recall and normalization affect recurrent stability and generalization. |
 | 2026-04-15 | Related · Recursive reasoning/inference | [C-voting: Confidence-Based Test-Time Voting without Explicit Energy Functions](https://arxiv.org/abs/2604.13521) | Selects latent recurrent trajectories by average top-1 confidence without requiring an energy function, and evaluates an attention-based ItrSA++ reasoner against HRM on Sudoku and mazes. |
 | 2026-04-15 | Core · Analysis | [Hierarchical vs. Flat Iteration in Shared-Weight Transformers](https://arxiv.org/abs/2604.14442) | Compares a two-timescale shared-weight language model with flat Universal Transformer recurrence under parameter-matched evaluations. |
+| 2026-04-15 | Resource · Poster | [Loop the Middle: Adaptive Depth Transformers via Selective Middle-Layer Recurrence](https://nlp.cs.illinois.edu/msld_poster_sessions.html) [Abstract](https://openreview.net/forum?id=3gPSHQIJbj) | MSLD poster 184 describes a shared middle block with per-token halting between a single-pass prefix and suffix. |
 | 2026-04-14 | Core · Architecture | [Parcae: Scaling Laws For Stable Looped Language Models](https://arxiv.org/abs/2604.12946) [Code](https://github.com/sandyresearch/parcae) | Constrains the input-injection dynamics of a looped language model and measures training- and inference-time scaling under the stabilized architecture. |
 | 2026-04-13 | Core · Analysis | [A Mechanistic Analysis of Looped Reasoning Language Models](https://arxiv.org/abs/2604.11791) | Analyzes cyclic fixed points and repeated inference stages across looped language models and their architectural variants. |
 | 2026-04-10 | Core · Application | [ELT: Elastic Looped Transformers for Visual Generation](https://arxiv.org/abs/2604.09168) | Distills intermediate recurrent loops from the maximum-depth configuration to obtain an elastic image and video generator. |
@@ -745,7 +762,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### March 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-03-31 | Core · Application | [UCell: rethinking generalizability and scaling of bio-medical vision models](https://arxiv.org/abs/2604.00243) [Code](https://github.com/jiyuuchc/ucell) | Builds a cell-segmentation model around a repeatedly reused two-layer vision Transformer with input reinjection and latent tokens, using chunked detached training to limit memory. |
 | 2026-03-30 | Core · Application | [LA-Sign: Looped Transformers with Geometry-aware Alignment for Skeleton-based Sign Language Recognition](https://arxiv.org/abs/2603.29057) | Combines shared-parameter latent transformer refinement with geometry-aware skeletal-text alignment for sign-language recognition. |
@@ -763,6 +780,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2026-03-14 | Core · Application | [BiCycle: Group-wise Recursive Transformer Based on ASR Mechanism](https://ojs.aaai.org/index.php/AAAI/article/view/40386) | Divides pretrained ASR layers into phonetic and linguistic groups, applies shared Transformer recursion within each group, and transfers knowledge with stepwise initialization and group-wise feature distillation. |
 | 2026-03-14 | Core · Application/adaptive depth | [Vision-MoR: Scaling Vision Transformer via Patch-Level Mixture-of-Recursions](https://ojs.aaai.org/index.php/AAAI/article/view/42471) | Combines spatially aware patch routing and shifted-window attention with a shared recursive Transformer loop, assigning patch-specific recurrent depth and enabling token-wise early exits for efficient vision backbones. |
 | 2026-03-11 | Core · Architecture | [SCORE: Replacing Layer Stacking with Contractive Recurrent Depth](https://arxiv.org/abs/2603.10544) | Replaces independent layer stacking with shared contractive recurrent updates and evaluates the design in transformer language models and other backbones. |
+| 2026-03-10 | Resource · Reproduction | [LLM Neuroanatomy: How I Topped the LLM Leaderboard Without Changing a Single Weight](https://dnhkng.github.io/posts/rys/) [Code](https://github.com/dnhkng/RYS) | David Noel Ng documents how he searched for contiguous runs of pretrained decoder layers to repeat at inference and evaluated the resulting models. |
 | 2026-03-09 | Core · Architecture | [Adaptive Loops and Memory in Transformers: Think Harder or Know More?](https://arxiv.org/abs/2603.08391) | Studies adaptive per-layer recurrence together with gated memory banks to separate iterative reasoning from parameter storage capacity. |
 | 2026-03-09 | Related · Recursive reasoning | [Tiny Autoregressive Recursive Models](https://arxiv.org/abs/2603.08082) [Code](https://github.com/pauliusrauba/autoregressive-TRM) | Compares autoregressive recursive refinement against controlled compute-matched transformer baselines and finds no reliable advantage for the full autoregressive TRM. |
 | 2026-03-05 | Related · Recursive reasoning/application | [Depth vs Recursion: Outperforming Transformers in Jigsaw Reconstruction](https://openreview.net/pdf?id=1zDG1o16xB) [Code](https://github.com/Tima-Toma/depth-vs-recursion) [OpenReview](https://openreview.net/forum?id=1zDG1o16xB) | Compares Tiny Recursive Models with parameter-matched untied encoder Transformers on jigsaw puzzles of increasing grid sizes and examines abrupt improvements during recursive training. ICLR 2026 Workshop on Recursive Self-Improvement. |
@@ -774,6 +792,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2026-03-03 | Related · Recursive reasoning/training | [Form Follows Function: Recursive Stem Model](https://arxiv.org/abs/2603.15641) [Code](https://github.com/navidivan/rsm) | Trains a TRM-style shared transition using detached warm-up iterations and final-step supervision, studying separate inner and outer depth growth, stochastic transitions, and test-time extrapolation. |
 | 2026-03-02 | Core · Architecture | [AdaPonderLM: Gated Pondering Language Models with Token-Wise Adaptive Depth](https://arxiv.org/abs/2603.01914) | Learns token-wise halting during recurrent language-model pretraining and reuses halted tokens' cached key-value states. |
 | 2026-03-02 | Related · Recursive reasoning/training | [How to Train Your HRM](https://openreview.net/pdf?id=vlh0YAVdkF) [OpenReview](https://openreview.net/forum?id=vlh0YAVdkF) | Compares pretraining, shared test-time fine-tuning, and per-task adaptation for HRM on ARC-AGI, finding that most of a limited test-time training budget is better spent on the shared fine-tuning stage. ICLR 2026 LIT Workshop. |
+| 2026-03-02 | Resource · Model release | [IQuest-Coder-V1: Releasing 7B/14B Family Models and 40B-Thinking Models](https://iquestlab.github.io/release-1.0-2603/index.html) [Model](https://huggingface.co/IQuestLab/IQuest-Coder-V1-40B-Loop-Thinking) | IQuest compares its coding models and describes how the 40B Loop-Thinking variant combines recurrent depth with generated reasoning traces. |
 | 2026-03-02 | Related · Latent feedback/adaptive computation | [PonderLM-3: Adaptive Token-Wise Pondering with Differentiable Masking](https://arxiv.org/abs/2603.02023) | Trains differentiable token-wise masks and a corresponding hard stopping rule to allocate shared-model passes over interleaved continuous thought states only where useful. |
 | 2026-03-02 | Related · Recursive reasoning/analysis | [Recursive Reasoning as Attractor Landscape Search: Mechanistic Dynamics of the Tiny Recursive Model](https://openreview.net/pdf?id=kKps9W1K7n) | Probes TRM trajectories on Sudoku-Extreme, finding that early hypotheses can stabilize at high-loss attractors and testing initialization perturbations to escape failures. ICLR 2026 LIT Workshop. |
 | 2026-03-02 | Related · Recursive reasoning | [Symbol-Equivariant Recurrent Reasoning Models](https://arxiv.org/abs/2603.02193) [Code](https://github.com/ml-jku/SE-RRM) | Builds symbol-permutation equivariance into HRM/TRM-style recurrent reasoners to reduce augmentation needs and improve size extrapolation. |
@@ -781,9 +800,10 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### February 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-02-24 | Core · Implementation | [LatentRecurrentDepthLM: An Open-Source Framework for Recurrent-Depth Language Models with Controllable Test-Time Compute](https://doi.org/10.31224/6512) [Code](https://github.com/codewithdark-git/LatentRecurrentDepthLM) [Model](https://huggingface.co/codewithdark/latent-recurrent-depth-lm) [Demo](https://huggingface.co/spaces/codewithdark/LatentRecurrentDepthLM) | Documents a PyTorch language model that repeatedly updates a continuous state with a shared block, samples recurrent depth during training, and exposes an inference-time loop budget. |
+| 2026-02-23 | Resource · Tutorial | [Scaling Latent Reasoning via Looped Language Models](https://vizuara.substack.com/p/scaling-latent-reasoning-via-looped) | Vizuara walks through Ouro's recurrent block and compares its approach to latent computation with hierarchical reasoning models. |
 | 2026-02-21 | Core · Application | [Detecting AI-Generated Forgeries via Iterative Manifold Deviation Amplification](https://arxiv.org/abs/2602.18842) | Feeds residuals reconstructed from a coarse forgery mask back into the same SegFormer-based encoder and decoder for a second localization pass. |
 | 2026-02-19 | Core · Application | [TRM-ViT: A Tiny Recursive Vision Transformer for Efficient Melanoma Detection](https://www.mdpi.com/2571-5577/9/2/45) | Reuses one standard vision Transformer encoder block across recursive steps to refine image tokens before the final melanoma-classification head. |
 | 2026-02-18 | Core · Analysis/retrofitting | [From Growing to Looping: A Unified View of Iterative Computation in LLMs](https://arxiv.org/abs/2602.16490) | Compares depth-grown and looped models through depth-wise mechanistic signatures, then tests inference-time looping of middle blocks in models trained by depth growth. |
@@ -803,7 +823,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### January 2026
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2026-01-31 | Core · Theory/analysis | [Beyond What Seems Necessary: Hidden Gains from Scaling Training-Time Reasoning Length under Outcome Supervision](https://arxiv.org/abs/2602.00927) | Studies why longer outcome-supervised training computation can improve out-of-distribution generalization after in-distribution saturation, combining looped-Transformer experiments with reasoning-token-budget experiments. |
 | 2026-01-30 | Related · Recursive reasoning/application | [Implementasi Hierarchical Reasoning Model (HRM) Pada Kasus Klasifikasi](https://ejurnal.undipa.ac.id/index.php/sisiti/article/view/2133) | Studies a simulated high-level/low-level HRM classifier on breast-cancer, diabetes, and Iris tabular datasets, reporting dependence on feature dimension and failures on some low-dimensional tasks. |
@@ -814,6 +834,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2026-01-15 | Related · Recursive reasoning | [Are Your Reasoning Models Reasoning or Guessing? A Mechanistic Analysis of Hierarchical Reasoning Models](https://arxiv.org/abs/2601.10679) [Code](https://github.com/renrua52/hrm-mechanistic-analysis) | Analyzes fixed-point failures and abrupt solution transitions in HRM and evaluates augmentation, input perturbation, and model bootstrapping. |
 | 2026-01-15 | Core · Analysis | [Loop as a Bridge: Can Looped Transformers Truly Link Representation Space and Natural Language Outputs?](https://arxiv.org/abs/2601.10242) | Tests whether additional recurrent depth closes the gap between represented knowledge and verbal reports, finding limited introspective access and partial degradation of internal knowledge. |
 | 2026-01-14 | Core · Training/analysis | [Energy-Entropy Regularization: The True Power of Minimal Looped Transformers](https://arxiv.org/abs/2601.09588) | Combines Tsallis-entropy regularization and Hamiltonian-inspired optimization to train a minimal single-head looped Transformer on a long-range induction task. |
+| 2026-01-12 | Resource · Pretraining experiments | [Looped-GPT: Looping During Pre-training improves Generalization](https://sanyalsunny111.github.io/posts/2026-01-15-post1-looped-gpt/) [Code](https://github.com/sanyalsunny111/Looped-GPT) | Shows how to feed the final block's output back to the input and compares recurrent and standard GPT training curves on OpenWebText. |
 | 2026-01-12 | Related · Recursive reasoning/application | [Tab-TRM: Tiny Recursive Model for Insurance Pricing on Tabular Data](https://arxiv.org/abs/2601.07675) | Adapts the TRM answer-and-reasoning-state pattern to insurance pricing with a compact fully connected recursive core, studying parameter-efficient tabular prediction. |
 | 2026-01-05 | Core · Theory | [Context-Free Recognition with Transformers](https://arxiv.org/abs/2601.01754) | Shows logarithmically looped Transformers can recognize context-free languages with polynomial padding, and gives lower padding requirements for unambiguous grammars; compares looped and fixed-depth recognition. |
 
@@ -821,8 +842,9 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### December 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
+| 2025-12-30 | Resource · Reading notes | [Paper Summary for Recursive Looped Transformers: Latent Reasoning](https://mr-philo.github.io/posts/2025/12/looped-2) | Ruizhe Wang reviews how repeated layers can implement intermediate reasoning steps and how depth-recurrent language models are trained. |
 | 2025-12-29 | Core · Application | [HELM-BERT: A Transformer for Medium-sized Peptide Property Prediction](https://arxiv.org/abs/2512.23175) [Code](https://github.com/clinfo/HELM-BERT) | Uses a DeBERTa-style encoder with two weight-tied refinement steps in its position-aware masked-token decoder and evaluates the resulting peptide representations. |
 | 2025-12-24 | Core · Application/forecasting | [Dynamic Attention (DynAttn): Interpretable High-Dimensional Spatio-Temporal Forecasting (with Application to Conflict Fatalities)](https://arxiv.org/abs/2512.21435) | Applies one self-attention encoder layer repeatedly to a rolling time window, then decodes the resulting representation into forecasts at several horizons. |
 | 2025-12-23 | Core · Analysis | [Block-Recurrent Dynamics in Vision Transformers](https://arxiv.org/abs/2512.19941) | Tests a block-recurrent hypothesis for trained ViTs by fitting compact recurrent surrogates, then analyzes their latent dynamics. |
@@ -839,7 +861,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### November 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-11-30 | Related · Partial sharing | [Parameter Reduction Improves Vision Transformers: A Comparative Study of Sharing and Width Reduction](https://arxiv.org/abs/2512.01059) [Code](https://github.com/anantha119/parameter-efficient-vit-mlps) | Ties the MLP weights of adjacent ViT blocks while retaining separate attention weights, and compares this sharing scheme with narrower MLPs at the same parameter count on ImageNet. |
 | 2025-11-26 | Related · Equilibrium reasoning | [Closed-Loop Transformers: Autoregressive Modeling as Iterative Latent Equilibrium](https://arxiv.org/abs/2511.21882) | Adds energy-based latent refinement before token commitment, with convergence analysis and preliminary binary-parity experiments. |
@@ -854,10 +876,12 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### October 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
+| 2025-10-30 | Resource · Serving | [Initial Ouro integration in vLLM](https://github.com/vllm-project/vllm/pull/27794) | The merged implementation shows how vLLM originally executed the shared layer stack. See the July 2026 entry for subsequent support changes. |
 | 2025-10-29 | Related · Recursive reasoning/application | [Implementasi Konsep Tiny Recursion Model Pada Kasus Klasifikasi](https://ejurnal.undipa.ac.id/index.php/jusiti/article/view/2046) | Implements a small shared two-layer neural classifier with ten recursive refinement steps in Keras/TensorFlow and evaluates tabular classification; the repeated operator is an MLP rather than a Transformer. |
 | 2025-10-29 | Core · Architecture | [Scaling Latent Reasoning via Looped Language Models](https://arxiv.org/abs/2510.25741) [Code](https://huggingface.co/ByteDance/Ouro-2.6B/blob/main/modeling_ouro.py) [Project](https://ouro-llm.github.io/) [Model](https://huggingface.co/ByteDance/Ouro-2.6B) | Ouro pretrains looped 1.4B and 2.6B language models on 7.7T tokens with entropy-regularized learned depth allocation. |
+| 2025-10-28 | Resource · Reading notes | [Paper Summary for Recursive Looped Transformers: Parameter Efficiency](https://mr-philo.github.io/posts/2025/10/looped-1) | Compares layer-sharing patterns, depth-specific LoRA adapters, and token routing through repeated blocks. |
 | 2025-10-28 | Core · Systems | [Parallel Loop Transformer for Efficient Test-Time Computation Scaling](https://arxiv.org/abs/2510.24824) | Overlaps different tokens' loop steps and shares first-loop KV through gated sliding-window attention to reduce loop latency and cache growth. |
 | 2025-10-27 | Core · Theory | [Key and Value Weights Are Probably All You Need: On the Necessity of the Query, Key, Value weight Triplet in Self-Attention Transformers](https://arxiv.org/abs/2510.23912) [Code](https://github.com/MarkoKarbevski/Wqkv_necessity) | Proves that shared-depth Transformers without normalization can eliminate the query projection through a common change of basis while preserving their input–output function, with conditions on invertibility and embedding–head tying. |
 | 2025-10-26 | Related · Recursive reasoning/RL | [HRM-Agent: Training a recurrent reasoning model in dynamic environments using reinforcement learning](https://arxiv.org/abs/2510.22832) | Trains an HRM variant with reinforcement learning in dynamic uncertain mazes, retaining recurrent inference states across environment steps to study reuse of earlier computation. |
@@ -888,7 +912,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### September 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-09-30 | Related · Recursive reasoning/analysis | [Hierarchical Reasoning Models: Perspectives and Misconceptions](https://arxiv.org/abs/2510.00355) | Examines HRM design choices and alternative recurrent variants while clarifying misconceptions; the revised paper removes erroneous results and changes conclusions from its first version. |
 | 2025-09-30 | Core · Analysis/inference | [Latent Thinking Optimization: Your Latent Reasoning Language Model Secretly Encodes Reward Signals in Its Latent Thoughts](https://arxiv.org/abs/2509.26314) [Code](https://github.com/ninglab/LTO) | Trains a latent reward classifier on Huginn recurrent thoughts and uses probabilistic latent-thinking optimization to improve answer correctness without requiring verbal reasoning traces. |
@@ -899,20 +923,22 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2025-09-16 | Related · Shared draft head | [FastMTP: Accelerating LLM Inference with Enhanced Multi-Token Prediction](https://arxiv.org/abs/2509.18362) [Code](https://github.com/Tencent-BAC/FastMTP) | FastMTP reuses one prediction head across successive draft positions and trains it on self-distilled examples to preserve dependencies between proposed tokens. |
 | 2025-09-16 | Core · Application | [Recurrent Cross-View Object Geo-Localization](https://arxiv.org/abs/2509.12757) | Reuses a Transformer decoder to refine cross-view localization queries against satellite features, with segmentation-prior distillation and hierarchical reference-feature enhancement. |
 | 2025-09-11 | Core · Application | [MGTraj: Multi-Granularity Goal-Guided Human Trajectory Prediction with Recursive Refinement Network](https://arxiv.org/abs/2509.09200) | Recursively refines complete trajectory proposals from coarse to fine temporal granularities using a shared Transformer encoder, with auxiliary velocity prediction and goal conditioning. |
+| 2025-09-03 | Resource · Illustrated guide | [Hierarchical Reasoning Models](https://www.tylercrosse.com/ideas/2025/hierarchical-reasoning-models/) | Uses Sudoku to illustrate iterative reasoning and how the two recurrent modules exchange information. |
 | 2025-09-02 | Survey | [Implicit Reasoning in Large Language Models: A Comprehensive Survey](https://arxiv.org/abs/2509.02350) [Resources](https://github.com/digailab/awesome-llm-implicit-reasoning) | Compares recurrent layers, adaptive token routing, and recurrent pretraining in a broader taxonomy of implicit reasoning. Covers Huginn's randomized depths and truncated gradients. |
 
 #### August 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-08-28 | Core · Application | [Multi-View 3D Point Tracking](https://arxiv.org/abs/2508.21060) [Code](https://github.com/ethz-vlg/mvtracker) [Project](https://ethz-vlg.github.io/mvtracker/) | Reapplies one spatiotemporal Transformer inside each video window to refine 3D track positions and features, recomputing local correlations in a fused multi-view point cloud after each pass. |
 | 2025-08-22 | Core · Analysis | [Beyond Memorization: Extending Reasoning Depth with Recurrence, Memory and Test-Time Compute Scaling](https://arxiv.org/abs/2508.16745) [Code](https://github.com/RodkinIvan/associative-recurrent-memory-transformer/tree/ACT) | Uses held-out cellular-automata rules to test compositional reasoning depth, measuring benefits and remaining limits of recurrence, memory, and extra inference compute. |
 | 2025-08-17 | Core · Application/parameter sharing | [Exploring Shared-Weight Mechanisms in Transformer and Conformer Architectures for Automatic Speech Recognition](https://www.isca-archive.org/interspeech_2025/rolland25_interspeech.html) | Compares whole-layer and component-wise depth sharing in Transformer and Conformer ASR, introduces Shared-Conformer, and evaluates transfer to low-resource children's speech recognition. |
+| 2025-08-15 | Resource · Independent evaluation | [The Hidden Drivers of HRM's Performance on ARC-AGI](https://arcprize.org/blog/hrm-analysis) [Code](https://github.com/arcprize/hierarchical-reasoning-model-analysis) | ARC Prize evaluates the model on hidden tasks and separates the contributions of hierarchy, outer-loop refinement, and task augmentation. |
 | 2025-08-02 | Core · Application/efficiency | [DELTAv2: Accelerating Dense 3D Tracking](https://arxiv.org/abs/2508.01170) [Code](https://github.com/snap-research/DenseTrack3Dv2) [Project](https://snap-research.github.io/DELTAv2/) | Speeds up iterative 3D tracking with a shared global-local Transformer by progressively adding trajectories between passes and reducing the cost of correlation features. |
 
 #### July 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-07-29 | Core · Training/reinforcement learning | [LSRL: Process-Supervised GRPO on Latent Recurrent States Improves Mathematical Reasoning](https://aclanthology.org/2025.findings-emnlp.669/) [OpenReview](https://openreview.net/forum?id=NcrDaFJfQk) | Decodes intermediate Huginn recurrent states to assign process rewards and applies LoRA-based GRPO, testing dense latent-step supervision for mathematical reasoning. |
 | 2025-07-25 | Related · Recursive reasoning | [A Neuroscience-Inspired Dual-Process Model of Compositional Generalization](https://arxiv.org/abs/2507.18868) | Uses a schema engine to guide repeated calls to a single Transformer trained on one-step compositional decomposition, testing systematic generalization on SCAN. |
@@ -928,7 +954,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### June 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-06-27 | Core · Adaptive depth/routing | [Towards Distributed Neural Architectures](https://arxiv.org/abs/2506.22389) | Learns token-dependent paths through reusable Transformer modules in arbitrary order, studying emergent module reuse, specialization, and compute allocation in vision and language models. |
 | 2025-06-26 | Related · Recursive reasoning | [Hierarchical Reasoning Model](https://arxiv.org/abs/2506.21734) [Code](https://github.com/sapientinc/HRM) | Uses two coupled recurrent modules at different timescales for latent planning and execution on Sudoku, mazes, and ARC without CoT supervision. |
@@ -940,7 +966,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### May 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-05-30 | Core · Retrofit/training | [SCOUT: Teaching Pre-trained Language Models to Enhance Reasoning via Flow Chain-of-Thought](https://arxiv.org/abs/2505.24181) | Fine-tunes recursive language models with teachers of increasing capacity and retrospective cross-attention over earlier iterations to supervise progressive latent reasoning without pretraining from scratch. |
 | 2025-05-27 | Related · Latent reasoning | [PonderLM: Pretraining Language Models to Ponder in Continuous Space](https://arxiv.org/abs/2505.20674) [Code](https://github.com/LUMIA-Group/PonderingLM) | Repeats full forward passes within token generation, feeding back a probability-weighted embedding mixture learned through self-supervised pretraining. |
@@ -954,14 +980,15 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### April 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-04-22 | Core · Application | [DSIT UNet a dual stream iterative transformer based UNet architecture for segmenting brain tumors from FLAIR MRI images](https://doi.org/10.1038/s41598-025-98464-4) | Reuses a latent Transformer between cross-attention reads of multiscale image features in a dual-stream U-Net for FLAIR brain-tumor segmentation. |
 | 2025-04-20 | Core · Application | [TAPIP3D: Tracking Any Point in Persistent 3D Geometry](https://arxiv.org/abs/2504.14717) [Code](https://github.com/zbw001/TAPIP3D) [Project](https://tapip3d.github.io/) | Feeds refined positions and visibility back into a shared trajectory Transformer that uses proxy tokens and 3D neighborhood attention features to track points in camera-stabilized geometry. |
+| 2025-04 | Resource · Conference poster | [Reasoning with Latent Thoughts: On the Power of Looped Transformers](https://iclr.cc/media/iclr-2025/Slides/28971.pdf) | The ICLR poster illustrates how a shared block simulates chain-of-thought steps and summarizes the paper's reasoning experiments. |
 
 #### March 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-03-14 | Core · Application | [VGGT: Visual Geometry Grounded Transformer](https://arxiv.org/abs/2503.11651) [Code](https://github.com/facebookresearch/vggt) [Project](https://vgg-t.github.io/) | Reuses a four-block Transformer in its camera head to refine pose and camera intrinsics from image tokens, with each pass conditioned on the previous camera estimate. |
 | 2025-03-05 | Core · Theory | [A Little Depth Goes a Long Way: The Expressive Power of Log-Depth Transformers](https://arxiv.org/abs/2503.03961) [Code](https://github.com/jopetty/word-problem/tree/willm/log-depth/log-depth) | Shows that shared-depth universal Transformers with logarithmic depth recognize regular languages and solve graph connectivity under the paper's specified attention and precision assumptions. |
@@ -969,7 +996,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### February 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-02-28 | Core · Theory | [Transformers Learn to Implement Multi-step Gradient Descent with Chain of Thought](https://arxiv.org/abs/2502.21212) | Analyzes learning multi-step in-context gradient descent; additionally proves performance benefits from looping linear Transformers rather than applying one untied step. |
 | 2025-02-27 | Core · Analysis/calibration | [Representations for Calibrating Uncertainty](https://arxiv.org/abs/2502.20167) [Loop experiments in v4](https://arxiv.org/abs/2502.20167v4) | The December 2026 revision tests whether features from dense and MoE models with repeated inner layers support calibrated estimates of prediction uncertainty. |
@@ -986,7 +1013,7 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 
 #### January 2025
 
-| Date | Track | Paper Title | Summary |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
 | 2025-01-30 | Core · Compression/retrofit | [DeltaLLM: Compress LLMs with Low-Rank Deltas between Shared Weights](https://arxiv.org/abs/2501.18596) | Compresses pretrained LLMs by sharing corresponding layers across subsequent Transformer blocks and learning depth-specific low-rank delta matrices with progressive module replacement. |
 | 2025-01-26 | Related · Systems/depth sharing | [StagFormer: Time Staggering Transformer Decoding for Running Layers In Parallel](https://arxiv.org/abs/2501.15665) | Staggers decoder stacks across token positions. A weight-sharing variant reuses the stack to approximate recurrence during inference. |
@@ -995,70 +1022,78 @@ All 779 papers are listed **newest first**. Papers from the same day are sorted 
 | 2025-01-18 | Core · Theory | [Neural Algorithmic Reasoning for Hypergraphs with Looped Transformers](https://arxiv.org/abs/2501.10688) | Constructs looped Transformers for hypergraph algorithms using reductions to graphs and hyperedge-aware encodings, with guarantees for Dijkstra and Helly simulations. |
 | 2025-01-10 | Related · FFN sharing/compression | [Merging Feed-Forward Sublayers for Compressed Transformers](https://arxiv.org/abs/2501.06126) [Code](https://github.com/nverma1/merging-ffs-compression) | Aligns and merges similar Transformer feedforward sublayers into a shared parameter set while retaining their execution positions, evaluating post-training compression across language, vision, and translation. |
 
-## Earlier preprints with 2025 venues
+<a id="earlier-preprints-with-2025-venues"></a>
 
-These 14 papers appeared on arXiv before 2025 and reached a venue in 2025. They are ordered by their original arXiv dates and **excluded from the main catalog count**.
+### 2024
 
-| arXiv v1 date | 2025 venue | Paper Title | Summary |
-| --- | --- | --- | --- |
-| 2024-11-04 | [ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/534ec8dfc0312d96e1c1b357304fadc2-Abstract-Conference.html) | [Adaptive Length Image Tokenization via Recurrent Allocation](https://arxiv.org/abs/2411.02393) [Code](https://github.com/ShivamDuggal4/adaptive-length-tokenizer) | Reapplies a shared encoder-decoder to refine image latents, adding tokens or halting patchwise as reconstruction needs change. |
-| 2024-10-31 | [ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/6e1e1d2e58afe1007da0bb76fac722a0-Abstract-Conference.html) | [DELTA: Dense Efficient Long-range 3D Tracking for any video](https://arxiv.org/abs/2410.24211) [Code](https://github.com/snap-research/DELTA_densetrack3d) [Project](https://snap-research.github.io/DELTA/) | Repeatedly applies a global-local Transformer to refine coarse 3D point positions and track features, then upsamples the resulting dense trajectories. |
-| 2024-10-28 | ICLR 2025 | [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://arxiv.org/abs/2410.20672) | Converts pretrained LLMs into recursively shared blocks and adds depth-specific low-rank adapters to relax strict weight tying; analyzes early exit with continuous depth-wise batching. |
-| 2024-10-23 | [TMLR 2025](https://openreview.net/pdf?id=rVtTAfeh3o) | [ALTA: Compiler-Based Analysis of Transformers](https://arxiv.org/abs/2410.18077) [Code](https://github.com/google-deepmind/alta) | Compiles programs with loops into weight-shared Universal Transformers and analyzes how the compiled blocks execute algorithmic tasks. |
-| 2024-10-15 | [AISTATS 2025](https://proceedings.mlr.press/v258/chen25i.html) | [Bypassing the Exponential Dependency: Looped Transformers Efficiently Learn In-context by Multi-step Gradient Descent](https://arxiv.org/abs/2410.11268) | Proves efficient multistep in-context gradient descent for linear looped Transformers under bounded data condition number, replacing exponential example dependence with a linear-in-dimension requirement. |
-| 2024-10-15 | [ICCV 2025](https://openaccess.thecvf.com/content/ICCV2025/html/Karaev_CoTracker3_Simpler_and_Better_Point_Tracking_by_Pseudo-Labelling_Real_Videos_ICCV_2025_paper.html) | [CoTracker3: Simpler and Better Point Tracking by Pseudo-Labelling Real Videos](https://arxiv.org/abs/2410.11831) [Code](https://github.com/facebookresearch/co-tracker) | Reuses one spatiotemporal Transformer to refine point positions, confidence, and visibility over a fixed video window, and studies pseudo-labeling on real videos. |
-| 2024-10-02 | ICML 2025 | [On Expressive Power of Looped Transformers: Theoretical Analysis and Enhancement via Timestep Encoding](https://arxiv.org/abs/2410.01405) [Code](https://github.com/kevin671/tmlt) | Derives approximation-rate limits for tied-depth Transformers and adds timestep-conditioned per-loop scaling to improve expressivity. |
-| 2024-10-02 | [ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/78ed45281dd746a265fff16ff75a02e5-Abstract-Conference.html) | [Transformers Handle Endogeneity in In-Context Linear Regression](https://arxiv.org/abs/2410.01265) | Constructs two-layer Transformer blocks repeatedly implementing bi-level gradient descent for instrumental-variable regression and proves exponential convergence to two-stage least squares. |
-| 2024-09-24 | ICLR 2025 | [Looped Transformers for Length Generalization](https://arxiv.org/abs/2409.15647) [Code](https://github.com/UW-Madison-Lee-Lab/looped-tf) | Learns iterative RASP-L computations with adaptive loop counts, improving extrapolation to longer arithmetic and algorithmic inputs. |
-| 2024-07-12 | [AAAI 2025](https://ojs.aaai.org/index.php/AAAI/article/view/34708) | [Transformer Layers as Painters](https://arxiv.org/abs/2407.09298) [Code](https://github.com/floatingsun/transformer_layers_as_painters) | Probes pretrained Transformer layers by repeating a middle block and by feeding averaged parallel-layer outputs back into the same layer group. |
-| 2024-03-29 | [TPAMI 2025](https://doi.org/10.1109/TPAMI.2025.3572489) | [SceneTracker: Long-term Scene Flow Estimation Network](https://arxiv.org/abs/2403.19924) [Code](https://github.com/wwsource/SceneTracker) | Reapplies a shared Transformer updater within each video window to refine point trajectories and feature states together. |
-| 2024-02-21 | [TMLR 2025](https://openreview.net/pdf?id=oYP2Pd5aQt) | [AlgoFormer: An Efficient Transformer Framework with Algorithmic Structures](https://arxiv.org/abs/2402.13572) | Combines a preprocessing Transformer, a shared looped core for iterative optimization, and a postprocessing Transformer; proves algorithm-representation results and evaluates language tasks. |
-| 2023-10-16 | [ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1eaa5146756be028ad6fff1efcc8e6bd-Abstract-Conference.html) | [CoTFormer: A Chain-of-Thought Driven Architecture with Budget-Adaptive Computation Cost at Inference](https://arxiv.org/abs/2310.10845) [Code](https://github.com/epfml/cotformer) | Reuses Transformer blocks while allowing attention to earlier recurrence states, then routes tokens through variable repeat counts to adapt inference compute. |
-| 2023-08-18 | [TPAMI 2025](https://doi.org/10.1109/TPAMI.2025.3595380) | [Deep Equilibrium Object Detection and Segmentation](https://arxiv.org/abs/2308.09564) [Code](https://github.com/MCG-NJU/DEQDet) | Extends DEQ query refinement from object detection to instance segmentation, using implicit fixed-point decoding, refinement-aware gradients, and perturbation-based deep supervision. Earlier DEQDet preprint; the 2025 journal version extends it to segmentation. |
+#### November 2024
 
-## Resources
-
-**23 resources** · Dates refer to the linked article, release, presentation, or merged change.
-
-| Date | Type | Resource | Notes |
+| Date | Track | Title | Summary |
 | :---: | :--- | :--- | :--- |
-| 2026-12-10 | Tutorial | [What Is a Looped Transformer? Architecture, Training, Uses](https://www.datacamp.com/tutorial/looped-transformer) | Illustrates what changes between passes through shared layers and introduces the training and inference costs of recurrent depth. |
-| 2026-11-23 | Lab article | [GLM-5.4: Toward Generalized Coding with Our First Loop Transformer](https://z.ai/blog/glm-5.4?lang=en) | Z.ai describes scaling both model size and the number of passes through a shared block, with observations from long coding tasks. |
-| 2026-11-21 | Technical walkthrough | [Looped Transformers: Compute-Matched Scaling, Training Gradients, and Internal Circuits](https://www.falcary.com/blogs/looped-transformers/) | Chaoran Feng connects compute-matched scaling studies with gradient truncation and experiments that probe what successive loops compute. |
-| 2026-11-20 | Lab article | [Introducing Inkling 2 Mini](https://thinkingmachines.ai/news/inkling-2-mini/) [Model](https://huggingface.co/thinkingmachines/Inkling-2-Mini) | Thinking Machines describes the three-pass middle stack, measures generated tokens, and studies how internal computation affects reasoning trace monitoring. |
-| 2026-11-20 | Model card | [TML-d24-varloop-research](https://thinkingmachines.ai/model-card/tml-d24-varloop-research/) [Model](https://huggingface.co/thinkingmachines/TML-d24-varloop-research) | A 24-layer multimodal MoE repeats its middle 12 layers one to five times. The card reports active computation per pass for experiments on a single checkpoint. |
-| 2026-09-30 | Training experiments | [Training a Looped Transformer: When to Repeat, Review, and Stop](https://huggingface.co/blog/TiGa-RCE/training-looped-transformers) | Small PyTorch experiments distinguish recurrent passes from optimizer updates and test interference and review schedules when learning tasks in sequence. |
-| 2026-09-02 | Architecture explainer | [OpenAI Astra and Looped Transformers](https://sebastianraschka.com/blog/2026/openai-astra-looped-transformers.html) | Sebastian Raschka uses Nanbeige4.2's repeated 22-layer stack to explain parameter storage, effective depth, and per-token compute. |
-| 2026-07-31 | Architecture ablations | [Towards Looped Models Done Right, Part I](https://huskydoge.github.io/husky-blog/posts/recursive_models/towards-looped-models-done-right/) | Benhao Huang compares Ouro and Huginn designs by varying the position of the recurrent stack, input injection, and the state carried between passes. |
-| 2026-07-25 | Serving | [Ouro support in vLLM](https://github.com/vllm-project/vllm/pull/49786) [Serving guide](https://ouro-llm.github.io/#vllm) | The removal PR and the project guide document the last supported release, the fixed four-pass execution path, and deployment options for older checkpoints. |
-| 2026-07-12 | Test-time training | [Loop deeper, or adapt? Test-time training in looped transformers](https://alvinzh04.github.io/blog/looped-ttt.html) | Alvin Zhang compares extra recurrent passes with an update to normalization scales, testing when adaptation helps on arithmetic problems. |
-| 2026-04-29 | Stability experiments | [Exact Input Writes Improve Stable Looped Language Models](https://huskydoge.github.io/husky-blog/posts/recursive_models/improve-parcae/) [Code](https://github.com/huskydoge/parcae-zoh-exact) | Compares Euler and exact zero-order-hold input updates in a Parcae variant, including implementation details and the cost of each update. |
-| 2026-04-19 | Compute accounting | [Loop-Model FLOPs and Memory in an Ablation Chain](https://huskydoge.github.io/husky-blog/posts/recursive_models/loop-cost/) | Works through forward and backward FLOPs, activation storage, truncation, and checkpointing as the recurrent training recipe changes. |
-| 2026-04-15 | Poster | [Loop the Middle: Adaptive Depth Transformers via Selective Middle-Layer Recurrence](https://nlp.cs.illinois.edu/msld_poster_sessions.html) [Abstract](https://openreview.net/forum?id=3gPSHQIJbj) | MSLD poster 184 describes a shared middle block with per-token halting between a single-pass prefix and suffix. |
-| 2026-03-10 | Reproduction | [LLM Neuroanatomy: How I Topped the LLM Leaderboard Without Changing a Single Weight](https://dnhkng.github.io/posts/rys/) [Code](https://github.com/dnhkng/RYS) | David Noel Ng documents how he searched for contiguous runs of pretrained decoder layers to repeat at inference and evaluated the resulting models. |
-| 2026-03-02 | Model release | [IQuest-Coder-V1: Releasing 7B/14B Family Models and 40B-Thinking Models](https://iquestlab.github.io/release-1.0-2603/index.html) [Model](https://huggingface.co/IQuestLab/IQuest-Coder-V1-40B-Loop-Thinking) | IQuest compares its coding models and describes how the 40B Loop-Thinking variant combines recurrent depth with generated reasoning traces. |
-| 2026-02-23 | Tutorial | [Scaling Latent Reasoning via Looped Language Models](https://vizuara.substack.com/p/scaling-latent-reasoning-via-looped) | Vizuara walks through Ouro's recurrent block and compares its approach to latent computation with hierarchical reasoning models. |
-| 2026-01-12 | Pretraining experiments | [Looped-GPT: Looping During Pre-training improves Generalization](https://sanyalsunny111.github.io/posts/2026-01-15-post1-looped-gpt/) [Code](https://github.com/sanyalsunny111/Looped-GPT) | Shows how to feed the final block's output back to the input and compares recurrent and standard GPT training curves on OpenWebText. |
-| 2025-12-30 | Reading notes | [Paper Summary for Recursive Looped Transformers: Latent Reasoning](https://mr-philo.github.io/posts/2025/12/looped-2) | Ruizhe Wang reviews how repeated layers can implement intermediate reasoning steps and how depth-recurrent language models are trained. |
-| 2025-10-30 | Serving | [Initial Ouro integration in vLLM](https://github.com/vllm-project/vllm/pull/27794) | The merged implementation shows how vLLM originally executed the shared layer stack. See the July 2026 entry for subsequent support changes. |
-| 2025-10-28 | Reading notes | [Paper Summary for Recursive Looped Transformers: Parameter Efficiency](https://mr-philo.github.io/posts/2025/10/looped-1) | Compares layer-sharing patterns, depth-specific LoRA adapters, and token routing through repeated blocks. |
-| 2025-09-03 | Illustrated guide | [Hierarchical Reasoning Models](https://www.tylercrosse.com/ideas/2025/hierarchical-reasoning-models/) | Uses Sudoku to illustrate iterative reasoning and how the two recurrent modules exchange information. |
-| 2025-08-15 | Independent evaluation | [The Hidden Drivers of HRM's Performance on ARC-AGI](https://arcprize.org/blog/hrm-analysis) [Code](https://github.com/arcprize/hierarchical-reasoning-model-analysis) | ARC Prize evaluates the model on hidden tasks and separates the contributions of hierarchy, outer-loop refinement, and task augmentation. |
-| 2025-04 | Conference poster | [Reasoning with Latent Thoughts: On the Power of Looped Transformers](https://iclr.cc/media/iclr-2025/Slides/28971.pdf) | The ICLR poster illustrates how a shared block simulates chain-of-thought steps and summarizes the paper's reasoning experiments. |
+| 2024-11-04 | Paper · [ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/534ec8dfc0312d96e1c1b357304fadc2-Abstract-Conference.html) | [Adaptive Length Image Tokenization via Recurrent Allocation](https://arxiv.org/abs/2411.02393) [Code](https://github.com/ShivamDuggal4/adaptive-length-tokenizer) | Reapplies a shared encoder-decoder to refine image latents, adding tokens or halting patchwise as reconstruction needs change. |
+
+#### October 2024
+
+| Date | Track | Title | Summary |
+| :---: | :--- | :--- | :--- |
+| 2024-10-31 | Paper · [ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/6e1e1d2e58afe1007da0bb76fac722a0-Abstract-Conference.html) | [DELTA: Dense Efficient Long-range 3D Tracking for any video](https://arxiv.org/abs/2410.24211) [Code](https://github.com/snap-research/DELTA_densetrack3d) [Project](https://snap-research.github.io/DELTA/) | Repeatedly applies a global-local Transformer to refine coarse 3D point positions and track features, then upsamples the resulting dense trajectories. |
+| 2024-10-28 | Paper · ICLR 2025 | [Relaxed Recursive Transformers: Effective Parameter Sharing with Layer-wise LoRA](https://arxiv.org/abs/2410.20672) | Converts pretrained LLMs into recursively shared blocks and adds depth-specific low-rank adapters to relax strict weight tying; analyzes early exit with continuous depth-wise batching. |
+| 2024-10-23 | Paper · [TMLR 2025](https://openreview.net/pdf?id=rVtTAfeh3o) | [ALTA: Compiler-Based Analysis of Transformers](https://arxiv.org/abs/2410.18077) [Code](https://github.com/google-deepmind/alta) | Compiles programs with loops into weight-shared Universal Transformers and analyzes how the compiled blocks execute algorithmic tasks. |
+| 2024-10-15 | Paper · [AISTATS 2025](https://proceedings.mlr.press/v258/chen25i.html) | [Bypassing the Exponential Dependency: Looped Transformers Efficiently Learn In-context by Multi-step Gradient Descent](https://arxiv.org/abs/2410.11268) | Proves efficient multistep in-context gradient descent for linear looped Transformers under bounded data condition number, replacing exponential example dependence with a linear-in-dimension requirement. |
+| 2024-10-15 | Paper · [ICCV 2025](https://openaccess.thecvf.com/content/ICCV2025/html/Karaev_CoTracker3_Simpler_and_Better_Point_Tracking_by_Pseudo-Labelling_Real_Videos_ICCV_2025_paper.html) | [CoTracker3: Simpler and Better Point Tracking by Pseudo-Labelling Real Videos](https://arxiv.org/abs/2410.11831) [Code](https://github.com/facebookresearch/co-tracker) | Reuses one spatiotemporal Transformer to refine point positions, confidence, and visibility over a fixed video window, and studies pseudo-labeling on real videos. |
+| 2024-10-02 | Paper · ICML 2025 | [On Expressive Power of Looped Transformers: Theoretical Analysis and Enhancement via Timestep Encoding](https://arxiv.org/abs/2410.01405) [Code](https://github.com/kevin671/tmlt) | Derives approximation-rate limits for tied-depth Transformers and adds timestep-conditioned per-loop scaling to improve expressivity. |
+| 2024-10-02 | Paper · [ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/78ed45281dd746a265fff16ff75a02e5-Abstract-Conference.html) | [Transformers Handle Endogeneity in In-Context Linear Regression](https://arxiv.org/abs/2410.01265) | Constructs two-layer Transformer blocks repeatedly implementing bi-level gradient descent for instrumental-variable regression and proves exponential convergence to two-stage least squares. |
+
+#### September 2024
+
+| Date | Track | Title | Summary |
+| :---: | :--- | :--- | :--- |
+| 2024-09-24 | Paper · ICLR 2025 | [Looped Transformers for Length Generalization](https://arxiv.org/abs/2409.15647) [Code](https://github.com/UW-Madison-Lee-Lab/looped-tf) | Learns iterative RASP-L computations with adaptive loop counts, improving extrapolation to longer arithmetic and algorithmic inputs. |
+
+#### July 2024
+
+| Date | Track | Title | Summary |
+| :---: | :--- | :--- | :--- |
+| 2024-07-12 | Paper · [AAAI 2025](https://ojs.aaai.org/index.php/AAAI/article/view/34708) | [Transformer Layers as Painters](https://arxiv.org/abs/2407.09298) [Code](https://github.com/floatingsun/transformer_layers_as_painters) | Probes pretrained Transformer layers by repeating a middle block and by feeding averaged parallel-layer outputs back into the same layer group. |
+
+#### March 2024
+
+| Date | Track | Title | Summary |
+| :---: | :--- | :--- | :--- |
+| 2024-03-29 | Paper · [TPAMI 2025](https://doi.org/10.1109/TPAMI.2025.3572489) | [SceneTracker: Long-term Scene Flow Estimation Network](https://arxiv.org/abs/2403.19924) [Code](https://github.com/wwsource/SceneTracker) | Reapplies a shared Transformer updater within each video window to refine point trajectories and feature states together. |
+
+#### February 2024
+
+| Date | Track | Title | Summary |
+| :---: | :--- | :--- | :--- |
+| 2024-02-21 | Paper · [TMLR 2025](https://openreview.net/pdf?id=oYP2Pd5aQt) | [AlgoFormer: An Efficient Transformer Framework with Algorithmic Structures](https://arxiv.org/abs/2402.13572) | Combines a preprocessing Transformer, a shared looped core for iterative optimization, and a postprocessing Transformer; proves algorithm-representation results and evaluates language tasks. |
+
+### 2023
+
+#### October 2023
+
+| Date | Track | Title | Summary |
+| :---: | :--- | :--- | :--- |
+| 2023-10-16 | Paper · [ICLR 2025](https://proceedings.iclr.cc/paper_files/paper/2025/hash/1eaa5146756be028ad6fff1efcc8e6bd-Abstract-Conference.html) | [CoTFormer: A Chain-of-Thought Driven Architecture with Budget-Adaptive Computation Cost at Inference](https://arxiv.org/abs/2310.10845) [Code](https://github.com/epfml/cotformer) | Reuses Transformer blocks while allowing attention to earlier recurrence states, then routes tokens through variable repeat counts to adapt inference compute. |
+
+#### August 2023
+
+| Date | Track | Title | Summary |
+| :---: | :--- | :--- | :--- |
+| 2023-08-18 | Paper · [TPAMI 2025](https://doi.org/10.1109/TPAMI.2025.3595380) | [Deep Equilibrium Object Detection and Segmentation](https://arxiv.org/abs/2308.09564) [Code](https://github.com/MCG-NJU/DEQDet) | Extends DEQ query refinement from object detection to instance segmentation, using implicit fixed-point decoding, refinement-aware gradients, and perturbation-based deep supervision. Earlier DEQDet preprint; the 2025 journal version extends it to segmentation. |
 
 <a id="confirmed-publications-with-unresolved-dates"></a>
 <a id="scope-and-inclusion-policy"></a>
 <a id="suggested-reading-order"></a>
 ## Reading guide
 
-Use the [suggested reading order](docs/reading-guide.md#suggested-reading-order) for a guided introduction, the [topic index](#browse-by-topic) for papers by research area, and the [date conventions](docs/reading-guide.md#date-conventions-and-ordering) when contributing entries.
+[Scope](docs/reading-guide.md#scope-and-inclusion-policy) · [Suggested reading](docs/reading-guide.md#suggested-reading-order) · [Date conventions](docs/reading-guide.md#date-conventions-and-ordering) · [Contributing](#contributing)
 
 ## Contributing
 
-Issues and PRs are welcome. For each paper, include:
+Issues and PRs are welcome. Include a primary link, a [verified date](docs/reading-guide.md#date-conventions-and-ordering), a short summary, and any author-linked code.
 
-- A primary paper URL and a date following the [date conventions](docs/reading-guide.md#date-conventions-and-ordering).
-- A brief explanation of what is looped and the appropriate Core / Related / Survey track.
-- Author- or paper-linked public code, when available.
+- For a paper, describe what is looped and choose **Core**, **Related** or **Survey**. For a pre-2025 paper published at a 2025 venue, use **Paper** followed by the venue.
+- For a resource, use **Resource** followed by its type, such as **Resource · Model card**.
 
-Insert each paper in its original month, newest first. Sort same-day papers by full title and place month-only entries last in their month. Keep topic links and the reading guide in sync. Preserve earlier versions in the same row, check for duplicates and update the counts and badges together. See the [full contribution policy](docs/reading-guide.md#contributing).
+Add the entry to the matching month, newest first. Sort all entries from the same day together by full title. Place month-only entries last. Keep versions of one paper in one row, check for duplicates and update the counts, badges, topic index and reading guide. See the [full contribution policy](docs/reading-guide.md#contributing).
